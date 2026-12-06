@@ -1,0 +1,82 @@
+{
+    "project_name": "sales-intelligence-mlops",
+    "manifest_version": "1.0",
+    "problem_type": "regression",
+    "experiment": {
+        "name": "Sales Intelligence - Forecasting",
+        "id": "1"
+    },
+    "model": {
+        "registered_name": "sales_forecast_model",
+        "version": "2",
+        "alias": "champion",
+        "configuration": "RandomForest_A",
+        "model_uri": "models:/sales_forecast_model@champion",
+        "version_uri": "models:/sales_forecast_model/2",
+        "training_run_id": "00016d1f1da7435a89744852b998a031",
+        "evaluation_run_id": "994b563b1d30492ea5c672bb4f29d4b7",
+        "status": "READY"
+    },
+    "configuration": {
+        "random_seed": 42,
+        "forecast_horizon_days": 1,
+        "target": "sales",
+        "total_features": 42,
+        "schema_version": "1.0",
+        "primary_metric": "WAPE",
+        "hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": 12,
+            "min_samples_split": 10,
+            "min_samples_leaf": 5,
+            "max_features": 0.8
+        }
+    },
+    "datasets": {
+        "train_records": 85740,
+        "validation_records": 7200,
+        "test_records": 3660,
+        "train_sha256": "9b94440719b72bce162bbc4a8a1e307cffbc55d4d5479bc76b8daed408ad919d",
+        "validation_sha256": "485600c914979c15c906f07661bc2b11de8c76ff4814cf42219be04bf6dc4345",
+        "test_sha256": "cd03415dff1f38ee7d22237603561e31a7305c2f93a8236250b798f8ceadc504"
+    },
+    "performance": {
+        "validation": {
+            "wape": 12.435624344958388,
+            "mae": 586.4994435597857,
+            "rmse": 1143.2376598194448,
+            "r2": 0.917260628627485
+        },
+        "test": {
+            "wape": 10.47665887236059,
+            "mae": 482.3080971529318,
+            "rmse": 923.4378999758916,
+            "r2": 0.9412292267084177
+        },
+        "baseline_validation": {
+            "wape": 18.235376194513737,
+            "mae": 860.0322504532407,
+            "rmse": 1736.956349178654,
+            "r2": 0.8090072062738463
+        },
+        "baseline_test": {
+            "wape": 17.72859997916553,
+            "mae": 816.161662349727,
+            "rmse": 1500.0536504180498,
+            "r2": 0.8449186405452246
+        },
+        "test_improvement_pct": 40.90532312380756
+    },
+    "environment": {
+        "python_version": "3.11.18",
+        "mlflow_version": "3.5.1"
+    },
+    "deployment": {
+        "status": "pending",
+        "framework": "FastAPI",
+        "containerization": "Docker",
+        "orchestration": "Kubernetes",
+        "planned_replicas": 3,
+        "model_loading": "MLflow Model Registry"
+    }
+}
