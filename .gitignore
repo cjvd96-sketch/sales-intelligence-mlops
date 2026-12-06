@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datos
+data/raw/*
+data/processed/*
+data/baseline/*
+data/drift/*
+!data/**/.gitkeep
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+
+# Modelos y archivos binarios
+*.pkl
+*.joblib
+*.onnx
+
+# Credenciales y configuraciones privadas
+.env
+.env.*
+!.env.example
+kaggle.json
+.streamlit/secrets.toml
+
+# Visual Studio Code
+.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
