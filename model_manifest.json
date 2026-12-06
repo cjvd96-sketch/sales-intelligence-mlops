@@ -72,11 +72,81 @@
         "mlflow_version": "3.5.1"
     },
     "deployment": {
-        "status": "pending",
+        "status": "deployed",
         "framework": "FastAPI",
         "containerization": "Docker",
         "orchestration": "Kubernetes",
         "planned_replicas": 3,
-        "model_loading": "MLflow Model Registry"
+        "model_loading": "MLflow Model Registry",
+        "environment": "local_kubernetes",
+        "namespace": "sales-intelligence",
+        "deployment_name": "sales-intelligence-api",
+        "service_name": "sales-intelligence-service",
+        "docker_image": "sales-intelligence-api:1.0.0",
+        "api_url": "http://127.0.0.1:30080",
+        "service_type": "NodePort",
+        "node_port": 30080,
+        "desired_replicas": 3,
+        "available_replicas": 3,
+        "deployed_model_version": "2",
+        "deployed_model_alias": "champion",
+        "verified_at": "2026-12-06T21:04:27.407278+00:00",
+        "validation": {
+            "load_balancing": {
+                "total_requests": 100,
+                "successful_requests": 100,
+                "failed_requests": 0,
+                "success_rate_pct": 100.0,
+                "unique_pods": 3,
+                "mean_latency_ms": 152.61749299970688,
+                "median_latency_ms": 90.35640000001877,
+                "p95_latency_ms": 450.92597500151874,
+                "max_latency_ms": 1583.0901999979687,
+                "total_time_seconds": 15.34509909999906,
+                "requests_per_second": 6.516738624386344
+            },
+            "self_healing": {
+                "deployment": "sales-intelligence-api",
+                "expected_replicas": 3,
+                "initial_pods": [
+                    "sales-intelligence-api-8fb77b844-4md7c",
+                    "sales-intelligence-api-8fb77b844-7qkpj",
+                    "sales-intelligence-api-8fb77b844-jgbcn"
+                ],
+                "deleted_pod": "sales-intelligence-api-8fb77b844-4md7c",
+                "replacement_pod": "sales-intelligence-api-8fb77b844-rr824",
+                "recovered": true,
+                "recovery_seconds": 41.55280560000028,
+                "total_requests": 32,
+                "successful_requests": 32,
+                "failed_requests": 0,
+                "success_rate_pct": 100.0,
+                "model_version": "2"
+            },
+            "scaling": [
+                {
+                    "stage": "Scale_Up",
+                    "initial_replicas": 3,
+                    "target_replicas": 5,
+                    "completed": true,
+                    "scaling_seconds": 41.63115860000107,
+                    "total_requests": 25,
+                    "successful_requests": 25,
+                    "failed_requests": 0,
+                    "success_rate_pct": 100.0
+                },
+                {
+                    "stage": "Scale_Down",
+                    "initial_replicas": 5,
+                    "target_replicas": 3,
+                    "completed": true,
+                    "scaling_seconds": 4.757826199998817,
+                    "total_requests": 3,
+                    "successful_requests": 3,
+                    "failed_requests": 0,
+                    "success_rate_pct": 100.0
+                }
+            ]
+        }
     }
 }

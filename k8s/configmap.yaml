@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sales-intelligence-config
+  namespace: sales-intelligence
+data:
+  MLFLOW_TRACKING_URI: "http://host.docker.internal:5000"
+  MODEL_NAME: "sales_forecast_model"
+  MODEL_ALIAS: "champion"
+  PYTHONUNBUFFERED: "1"
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
