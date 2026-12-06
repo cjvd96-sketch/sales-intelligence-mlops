@@ -53,3 +53,9 @@ Thumbs.db
 *.zip
 *.rar
 *.7z
+
+# Almacenamiento local de MLflow
+mlflow.db
+mlflow.db-*
+mlruns/
+mlartifacts/
