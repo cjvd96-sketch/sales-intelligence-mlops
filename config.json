@@ -1,0 +1,47 @@
+{
+    "project_name": "sales-intelligence-mlops",
+    "random_seed": 42,
+    "target": "sales",
+    "granularity": [
+        "date",
+        "store_nbr",
+        "family"
+    ],
+    "selected_stores": [
+        44,
+        45,
+        47,
+        3,
+        49,
+        46,
+        48,
+        51,
+        8,
+        50
+    ],
+    "selected_families": [
+        "GROCERY I",
+        "BEVERAGES",
+        "PRODUCE",
+        "CLEANING",
+        "DAIRY",
+        "BREAD/BAKERY"
+    ],
+    "train_end": "2016-12-31",
+    "validation_end": "2017-04-30",
+    "test_end": "2017-06-30",
+    "monitoring_end": "2017-08-15",
+    "forecast_horizon_days": 1,
+    "primary_metric": "WAPE",
+    "secondary_metrics": [
+        "MAE",
+        "RMSE",
+        "R2"
+    ],
+    "missing_calendar_dates": [
+        "2013-12-25",
+        "2014-12-25",
+        "2015-12-25",
+        "2016-12-25"
+    ]
+}
