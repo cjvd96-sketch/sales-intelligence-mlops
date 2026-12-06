@@ -1,0 +1,50 @@
+# Control de versiones
+.git/
+.gitignore
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Configuraciones locales
+.vscode/
+.idea/
+.env
+
+# Archivos temporales de Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos y notebooks
+data/
+notebooks/
+
+# Documentacion y resultados
+docs/
+reports/
+
+# Almacenamiento local de MLflow
+mlflow.db
+mlflow.db-*
+mlruns/
+mlartifacts/
+
+# Componentes independientes
+tests/
+frontend/
+monitoring/
+k8s/
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+
+# Otros archivos
+*.log
+.DS_Store
+Thumbs.db
