@@ -1,0 +1,43 @@
+{
+    "experiment_name": "Sales Intelligence - Monitoring",
+    "experiment_id": "2",
+    "monitoring_run_id": "7b0d5d46c1924f488276318a752a7daa",
+    "model_name": "sales_forecast_model",
+    "model_version": "2",
+    "total_runs_verified": 7,
+    "all_runs_finished": true,
+    "operational_decision": "INTENSIFICAR MONITOREO",
+    "automatic_retraining": false,
+    "simulation_runs": [
+        {
+            "Tipo": "Data Drift",
+            "Escenario": "Control",
+            "Run_ID": "bec7b0497f12442c92167211e06763df"
+        },
+        {
+            "Tipo": "Data Drift",
+            "Escenario": "Moderado",
+            "Run_ID": "74c08ce6ab604afeafd2a1434a6d4f64"
+        },
+        {
+            "Tipo": "Data Drift",
+            "Escenario": "Severo",
+            "Run_ID": "59ff61e7e12e4e92bf9adf64ff80db63"
+        },
+        {
+            "Tipo": "Concept Drift",
+            "Escenario": "Control",
+            "Run_ID": "9dda1614daa6467cb6a4dcb92ebddf0a"
+        },
+        {
+            "Tipo": "Concept Drift",
+            "Escenario": "Moderado",
+            "Run_ID": "0bc48c38c4a640eb93c9c6602d995a27"
+        },
+        {
+            "Tipo": "Concept Drift",
+            "Escenario": "Severo",
+            "Run_ID": "e0a9a88bf3e64eed8a9687a84f4d36f1"
+        }
+    ]
+}

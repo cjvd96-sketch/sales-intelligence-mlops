@@ -1,0 +1,30 @@
+{
+    "schema_version": "1.0",
+    "model_name": "sales_forecast_model",
+    "model_version": "2",
+    "data_drift": {
+        "metric": "PSI",
+        "warning": 0.1,
+        "critical": 0.25,
+        "bins": 10,
+        "null_warning_pp": 5,
+        "null_critical_pp": 10
+    },
+    "performance": {
+        "metric": "WAPE",
+        "reference_wape": 10.47665887236059,
+        "warning_relative_pct": 10.0,
+        "critical_relative_pct": 25.0,
+        "rolling_window_days": 7,
+        "consecutive_critical_days": 3
+    },
+    "commercial": {
+        "warning_deviation_pct": 10.0,
+        "critical_deviation_pct": 20.0
+    },
+    "retraining": {
+        "automatic_retraining": false,
+        "approval_required": true,
+        "independent_evaluation_required": true
+    }
+}

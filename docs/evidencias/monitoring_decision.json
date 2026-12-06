@@ -1,0 +1,11 @@
+{
+    "monitoring_end": "2017-08-15",
+    "model_version": "2",
+    "total_alerts": 20,
+    "critical_alerts": 12,
+    "warning_alerts": 8,
+    "max_consecutive_critical_days": 2,
+    "Decision": "INTENSIFICAR MONITOREO",
+    "Reentrenar": false,
+    "Motivo": "Existen desviaciones que requieren investigacion"
+}
