@@ -73,3 +73,6 @@ reports/informe_final/scripts/playwright_env/
 
 # Archivos temporales de documentacion
 ~$*
+
+# Estado local de la automatizacion
+/runtime/

@@ -405,3 +405,9 @@ Arquitectura MLOps implementada y en proceso de cierre técnico y documentación
 ## 19. Finalidad académica
 
 Proyecto final de MLOps orientado a demostrar la integración del ciclo de vida de Machine Learning con procesos de inteligencia comercial, observabilidad, reproducibilidad y gobierno de modelos.
+
+## Inicio y detención automatizados en Windows
+
+Con Docker Desktop, Kubernetes, Conda y los artefactos locales del proyecto preparados, ejecute `INICIAR_PROYECTO.bat` con doble clic. La automatización comprueba los servicios, espera las tres réplicas y abre Streamlit; cuando crea un túnel administrado, comprueba su enlace temporal y trata de copiarlo al portapapeles. El túnel rápido no tiene autenticación por defecto.
+
+Ejecute `DETENER_PROYECTO.bat` para detener selectivamente Cloudflare, Streamlit y MLflow iniciados por la automatización y cuya identidad pueda comprobarse. Docker Desktop y Kubernetes permanecen activos. Los registros y enlaces temporales están en `runtime/`, excluido de Git. Consulte [la guía de automatización](scripts/README_automatizacion.md) para requisitos, diagnóstico y limitaciones.
