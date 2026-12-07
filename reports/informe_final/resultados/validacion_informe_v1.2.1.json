@@ -1,0 +1,79 @@
+{
+  "integridad_docx": true,
+  "reproducido_xml_identico": true,
+  "reproducido_imagenes_identicas": true,
+  "palabras_con_tablas": 8099,
+  "palabras_fuera_tablas_incluye_titulos_y_pies": 7225,
+  "capitulos": 17,
+  "tablas": 20,
+  "tablas_encabezado_repetible": 20,
+  "imagenes": 29,
+  "imagenes_duplicadas": 0,
+  "campos_SEQ_figuras": 29,
+  "campos_SEQ_tablas": 20,
+  "campos_TOC": 3,
+  "sin_caracter_reemplazo": true,
+  "sin_seccion_duplicada": true,
+  "sin_contradiccion_capturas": true,
+  "version_documental_121": true,
+  "champion_v2": true,
+  "alertas_19": true,
+  "pruebas_54_y_6082": true,
+  "nombres_modelo_legibles": true,
+  "wape_validacion_4_decimales": true,
+  "bibliografia_en_orden": true,
+  "sha256_documento": "c805c700afed7ea1d61884bb8d4c8f76b50bbac237edaa9cc58a1563dff09d76",
+  "referencias": 13,
+  "verificacion_primaria_xml_y_json": true,
+  "fuentes_con_hash_previos_verificadas": 123,
+  "fuentes_con_hash_previos_sin_cambios": 123,
+  "prompts_leidos": [
+    {
+      "archivo": "01_prompt_informe_cientifico.md",
+      "sha256": "25e3e8949070cb384de06c7b6f7e02f5bf1675d8190de44a2766876dfbcb2a9e"
+    },
+    {
+      "archivo": "02_prompt_capturas_streamlit.md",
+      "sha256": "800dd27640925fb4a07a1654da06fc9f17a98779377b1feb0c6413de12bbdc12"
+    },
+    {
+      "archivo": "03_prompt_ampliacion_cientifica.md",
+      "sha256": "252d7cfad1b6cf5d17ca8f4b4c1b48167dcf39dd158a47e7b221bcfd503e392c"
+    },
+    {
+      "archivo": "04_prompt_validacion_final.md",
+      "sha256": "56a49141c4b6ed5d9b3cf6dcc57d5fe007669acc06eb139534a85bed4ba8ad8b"
+    },
+    {
+      "archivo": "05_prompt_consolidacion_definitiva.md",
+      "sha256": "f9ad0f43dcc04772cbe3f47fa5bc368e1c3e232e8b941fed885aa8b01110dd9d"
+    }
+  ],
+  "referencias_revision_externa": {
+    "accesibles": [
+      "Breiman",
+      "Chen y Guestrin",
+      "Ke y colaboradores",
+      "Hyndman y Athanasopoulos",
+      "Sculley y colaboradores",
+      "MLflow",
+      "FastAPI",
+      "Docker",
+      "Kubernetes",
+      "Streamlit"
+    ],
+    "acceso_limitado": [
+      "Gama y colaboradores: ACM inaccesible en esta sesión",
+      "Kaufman y colaboradores: ACM inaccesible en esta sesión",
+      "Kaggle: página sin contenido legible mediante la herramienta"
+    ],
+    "nota": "Los metadatos de Gama y Kaufman se localizaron en resultados de búsqueda previos; no se comprobó el artículo completo en esta sesión."
+  },
+  "no_verificado": [
+    "Paginación y revisión visual de todas las páginas",
+    "Índices actualizados en Word",
+    "Revisión humana integral y cumplimiento APA al detalle",
+    "Reproducción en entorno limpio",
+    "Ausencia completa de información privada"
+  ]
+}

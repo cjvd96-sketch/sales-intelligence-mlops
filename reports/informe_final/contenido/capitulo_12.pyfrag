@@ -1,0 +1,8 @@
+csvtable('Alertas integradas por origen, ejecución corregida','67_resumen_motor_alertas.csv',['Origen','CRITICO','ADVERTENCIA','Total'],['Origen','Críticas','Advertencias','Total'])
+table('Corrección de clasificación de time_index',['Indicador','Antes','Después'],[['Alertas integradas','20','19'],['Críticas','12','11'],['Drift comercial crítico','9','8'],['Advertencias','8','8']],'notebooks/04_monitoreo_drift.ipynb y reports/monitoring/20261207T003010360971Z/summary.json')
+para('La ejecución corregida registra cero problemas de calidad, máximo de dos días críticos consecutivos y decisión INTENSIFICAR MONITOREO. La política solicita aprobación y evaluación independiente antes de promover otro modelo; no realiza reentrenamiento automático. El WAPE de monitoreo es 23,4345 % menor en términos relativos al test, pero ambos periodos tienen composiciones distintas: no se demuestra una mejora causada por el sistema. Los escenarios promocionales y de degradación son simulaciones, no sucesos empresariales reales.')
+fig('22_comparacion_drift_estacional.png','Comparación de PSI general y estacional','La elección de referencia cambia la magnitud del PSI. Las variables temporales deben interpretarse por su avance cronológico y conservarse bajo seguimiento.')
+
+insertar_diagrama('07_alertas','Motor integrado de alertas','Representación conceptual basada en el proyecto; las relaciones no constituyen por sí mismas una medición empírica.')
+
+insertar_diagrama('08_politica','Política de reentrenamiento','Representación conceptual basada en el proyecto; las relaciones no constituyen por sí mismas una medición empírica.')

@@ -1,0 +1,48 @@
+{
+  "exitosas": {
+    "docx_zip_integro": true,
+    "abre_con_python_docx": true,
+    "imagenes_incrustadas": 25,
+    "capitulos": 17,
+    "tablas": 21,
+    "figuras": 26,
+    "diagramas": 9,
+    "capturas_streamlit": 7,
+    "pruebas_xml": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "54",
+      "time": "6.082",
+      "timestamp": "2026-12-06T20:43:57.411684-04:00"
+    },
+    "monitoreo_alertas": 19,
+    "modelo_version": "2",
+    "fuentes_leidas_con_hash": 123,
+    "metricas_inspeccionadas": 75,
+    "figuras_originales_inspeccionadas": 29,
+    "referencias": 13,
+    "figuras_estadisticas_incluidas": 10,
+    "diagramas_originales": 9
+  },
+  "pendientes": [
+    "Revisi?n humana de contenido y presentaci?n",
+    "Renderizado y revisi?n visual de todas las p?ginas; automatizaci?n Word no respondi?",
+    "Auditor?a independiente de resultados y referencias",
+    "Actualizaci?n y validaci?n de los ?ndices de Word",
+    "Profundizaci?n de los 17 cap?tulos y eliminaci?n de figura repetida"
+  ],
+  "no_aplicables": [
+    "Reentrenamiento",
+    "Reinicio de servicios",
+    "Commit y push"
+  ],
+  "limitaciones": [
+    "La ampliaci?n se concentra en una secci?n t?cnica complementaria y no todos los 17 cap?tulos alcanzan individualmente la profundidad solicitada.",
+    "Hay una figura estad?stica repetida: la evoluci?n de WAPE (24_evolucion_wape_monitoreo.png).",
+    "Los ?ndices son campos actualizables, pero la construcci?n de r?tulos no asegura ?ndices de figuras y tablas completos.",
+    "La bibliograf?a y el contenido precisan revisi?n humana, incluida la conformidad exacta con APA 7.",
+    "No se ha comprobado la legibilidad completa del documento ni la reproducci?n en un entorno limpio."
+  ]
+}

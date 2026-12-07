@@ -1,0 +1,402 @@
+{
+  "fecha_utc": "2026-12-07T01:13:17.961160+00:00",
+  "herramienta": "Playwright 1.56.0 + Google Chrome headless",
+  "servicios": {
+    "streamlit": {
+      "url": "http://127.0.0.1:8501",
+      "status": 200
+    },
+    "mlflow": {
+      "url": "http://127.0.0.1:5000",
+      "status": 200
+    },
+    "swagger": {
+      "url": "http://127.0.0.1:30080/docs",
+      "status": 200
+    }
+  },
+  "capturas": [
+    {
+      "archivo": "capturas/01_resumen_ejecutivo_01.png",
+      "modulo": "Resumen ejecutivo",
+      "seccion": 1,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:11:32.914726+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "18af55f95d12e9a20a236ba8bf4eda8515cfdde76f3dfa69fe53ae9a188d5588",
+      "observacion": "desplazamiento 0px; alto 1585px"
+    },
+    {
+      "archivo": "capturas/01_resumen_ejecutivo_02.png",
+      "modulo": "Resumen ejecutivo",
+      "seccion": 2,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:11:34.726150+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "afd3b0c1b0dd84436882ee7ed5f39ade63521b026419d76ae5af608672a98c91",
+      "observacion": "desplazamiento 505px; alto 1585px"
+    },
+    {
+      "archivo": "capturas/02_analisis_ventas_01.png",
+      "modulo": "Análisis de ventas",
+      "seccion": 1,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:11:40.968600+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "938fec2982c1959335c27202c785b43b9734d6509e236fbbe7c555e42e2922b1",
+      "observacion": "desplazamiento 0px; alto 2482px"
+    },
+    {
+      "archivo": "capturas/02_analisis_ventas_02.png",
+      "modulo": "Análisis de ventas",
+      "seccion": 2,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:11:42.705828+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "0ff78659b044f8e01af5d51d39ea4bc4f86410a62912a9d5ebfb350384873602",
+      "observacion": "desplazamiento 750px; alto 2482px"
+    },
+    {
+      "archivo": "capturas/02_analisis_ventas_03.png",
+      "modulo": "Análisis de ventas",
+      "seccion": 3,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:11:44.401669+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "defa4141017e39b87ab512100e184ba654b485a53c748345059603a484fb807f",
+      "observacion": "desplazamiento 1402px; alto 2482px"
+    },
+    {
+      "archivo": "capturas/03_prediccion_ventas_01.png",
+      "modulo": "Predicción de ventas",
+      "seccion": 1,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:11:49.717027+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "8bf227c5d875c531d7ce7950fed0200dfb83aea0b1b31178a40410d968763e96",
+      "observacion": "desplazamiento 0px; alto 1716px"
+    },
+    {
+      "archivo": "capturas/03_prediccion_ventas_02.png",
+      "modulo": "Predicción de ventas",
+      "seccion": 2,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:11:51.279906+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "84884f00087e398da42e0c5b7fa6f7d38bfdf23375ac5bd31b0118feb6950a2f",
+      "observacion": "desplazamiento 636px; alto 1716px"
+    },
+    {
+      "archivo": "capturas/04_data_drift_01.png",
+      "modulo": "Data Drift",
+      "seccion": 1,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:11:56.378822+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "f4ecec9fc88cb2b10a5b2a13a927bfe33c2129b975c3594484687367d0a1a337",
+      "observacion": "desplazamiento 0px; alto 3821px"
+    },
+    {
+      "archivo": "capturas/04_data_drift_02.png",
+      "modulo": "Data Drift",
+      "seccion": 2,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:11:57.924982+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "68924da9bd780eeb65a23361aa51813133ed3d4f3dae79d6ee0747c163499408",
+      "observacion": "desplazamiento 750px; alto 3821px"
+    },
+    {
+      "archivo": "capturas/04_data_drift_03.png",
+      "modulo": "Data Drift",
+      "seccion": 3,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:11:59.537000+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "0c2e5bebbf55f8e5fcc38678246b67bbc9b188976e161b03edf498328ec2fd90",
+      "observacion": "desplazamiento 1500px; alto 3821px"
+    },
+    {
+      "archivo": "capturas/04_data_drift_04.png",
+      "modulo": "Data Drift",
+      "seccion": 4,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:01.141736+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "fe5b213f86f6bb68af5492527dd3fb8d772a9032256fdddf3dc8b431d422ac58",
+      "observacion": "desplazamiento 2250px; alto 3821px"
+    },
+    {
+      "archivo": "capturas/04_data_drift_05.png",
+      "modulo": "Data Drift",
+      "seccion": 5,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:02.811690+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "17563b73a4bfb7c2552848675af5b1f5d9d62ad3301986d4fd5f29c8da413f5b",
+      "observacion": "desplazamiento 2741px; alto 3821px"
+    },
+    {
+      "archivo": "capturas/05_concept_drift_01.png",
+      "modulo": "Concept Drift",
+      "seccion": 1,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:07.961101+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "a429e47064b695ffb6a46a03a3e64b4b17382bc5bdd9201afc926b901898d1cd",
+      "observacion": "desplazamiento 0px; alto 4508px"
+    },
+    {
+      "archivo": "capturas/05_concept_drift_02.png",
+      "modulo": "Concept Drift",
+      "seccion": 2,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:09.530133+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "07a7004cb1d6aaf4d78562ee20b90601f3b2a77efd4b8c1b6d071f516797d781",
+      "observacion": "desplazamiento 750px; alto 4508px"
+    },
+    {
+      "archivo": "capturas/05_concept_drift_03.png",
+      "modulo": "Concept Drift",
+      "seccion": 3,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:11.155289+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "f5d63bb0c6d7f19f78033bb7cad46baef1e61e706ce9e87c5e901bea16ab4655",
+      "observacion": "desplazamiento 1500px; alto 4508px"
+    },
+    {
+      "archivo": "capturas/05_concept_drift_04.png",
+      "modulo": "Concept Drift",
+      "seccion": 4,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:12.735490+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "69eee7fc9c916b02e84207889ba54b2342439f3bd7c2206b9f4dc5f659cf2de8",
+      "observacion": "desplazamiento 2250px; alto 4508px"
+    },
+    {
+      "archivo": "capturas/05_concept_drift_05.png",
+      "modulo": "Concept Drift",
+      "seccion": 5,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:14.354614+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "504831053d3d2e7d26f80fc369e680d5328bef54ef3a7573a19e56f2825f28ef",
+      "observacion": "desplazamiento 3000px; alto 4508px"
+    },
+    {
+      "archivo": "capturas/05_concept_drift_06.png",
+      "modulo": "Concept Drift",
+      "seccion": 6,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:16.063353+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "3a869daface19c14195eb70a4ee8fe0d95444cc196627a74310e0fee97381ba9",
+      "observacion": "desplazamiento 3428px; alto 4508px"
+    },
+    {
+      "archivo": "capturas/06_alertas_comerciales_01.png",
+      "modulo": "Alertas comerciales",
+      "seccion": 1,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:21.381506+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "f3ea8d6dc612c70464ce023bdbc27888e25445918062171b8de492ef2a788e4a",
+      "observacion": "desplazamiento 0px; alto 4334px"
+    },
+    {
+      "archivo": "capturas/06_alertas_comerciales_02.png",
+      "modulo": "Alertas comerciales",
+      "seccion": 2,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:22.928706+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "f83dfa9fe6b0e2787d7f9dd9009e888297deecf93ccba4e5066da352b3b3bc2a",
+      "observacion": "desplazamiento 750px; alto 4334px"
+    },
+    {
+      "archivo": "capturas/06_alertas_comerciales_03.png",
+      "modulo": "Alertas comerciales",
+      "seccion": 3,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:24.531164+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "da75d7396c0fe4baccd4e91b09ea37c0ae8dbf90e5b835752770e5ade28a0d33",
+      "observacion": "desplazamiento 1500px; alto 4334px"
+    },
+    {
+      "archivo": "capturas/06_alertas_comerciales_04.png",
+      "modulo": "Alertas comerciales",
+      "seccion": 4,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:26.108808+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "c3868bf9b87cc60acaf80ea2340a462b1be0da5f27253cbacf14ee33c7dae6e2",
+      "observacion": "desplazamiento 2250px; alto 4334px"
+    },
+    {
+      "archivo": "capturas/06_alertas_comerciales_05.png",
+      "modulo": "Alertas comerciales",
+      "seccion": 5,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:27.767000+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "a1064841834816a4ccf139ab8192d255dc72bb52d18b7abd85a9025f05bf436b",
+      "observacion": "desplazamiento 3000px; alto 4334px"
+    },
+    {
+      "archivo": "capturas/06_alertas_comerciales_06.png",
+      "modulo": "Alertas comerciales",
+      "seccion": 6,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:29.332863+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "7a73897e07f7c23c77e8a0d368261205d0e85c96d5a9c7f75154764166d453a2",
+      "observacion": "desplazamiento 3254px; alto 4334px"
+    },
+    {
+      "archivo": "capturas/07_infraestructura_mlops_01.png",
+      "modulo": "Infraestructura",
+      "seccion": 1,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:34.607030+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "14f8899d63abdefa1df17724cb98b76cbfb5f0c15cdeee54a32db93d52d773b8",
+      "observacion": "desplazamiento 0px; alto 5200px"
+    },
+    {
+      "archivo": "capturas/07_infraestructura_mlops_02.png",
+      "modulo": "Infraestructura",
+      "seccion": 2,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:36.273322+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "0b0f5830bf6aeb41943bc7e04059bafd549cb4e1052feed0bf82f3d95416cad5",
+      "observacion": "desplazamiento 750px; alto 5200px"
+    },
+    {
+      "archivo": "capturas/07_infraestructura_mlops_03.png",
+      "modulo": "Infraestructura",
+      "seccion": 3,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:38.027512+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "092dadb8130260a3a899f968c5cde6e3ed39e9fa6cd8efa0906cc8f0abb6ca3b",
+      "observacion": "desplazamiento 1500px; alto 5200px"
+    },
+    {
+      "archivo": "capturas/07_infraestructura_mlops_04.png",
+      "modulo": "Infraestructura",
+      "seccion": 4,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:39.618454+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "1d47fc4c94f84d0b5bb65f304cd50065508c5430a85885427136a728a5564adf",
+      "observacion": "desplazamiento 2250px; alto 5200px"
+    },
+    {
+      "archivo": "capturas/07_infraestructura_mlops_05.png",
+      "modulo": "Infraestructura",
+      "seccion": 5,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:41.232506+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "d9c71d68d1d6a0ab350126eec56e5b50ee1cd0361122d0204fd2e505fb348739",
+      "observacion": "desplazamiento 3000px; alto 5200px"
+    },
+    {
+      "archivo": "capturas/07_infraestructura_mlops_06.png",
+      "modulo": "Infraestructura",
+      "seccion": 6,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:42.808658+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "e07154187017c3cadc588fd3dac6ea572f2c9d92c819fa912a6c12cef85f1d17",
+      "observacion": "desplazamiento 3750px; alto 5200px"
+    },
+    {
+      "archivo": "capturas/07_infraestructura_mlops_07.png",
+      "modulo": "Infraestructura",
+      "seccion": 7,
+      "url": "http://127.0.0.1:8501/",
+      "capturada": "2026-12-07T01:12:44.447317+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "00294e0d789057c639633be5011607e45d530d3ff94cbf0837e52a2a088516d6",
+      "observacion": "desplazamiento 4120px; alto 5200px"
+    },
+    {
+      "archivo": "capturas/08_mlflow_experimentos.png",
+      "modulo": "MLflow experimentos",
+      "seccion": 1,
+      "url": "http://127.0.0.1:5000/#/experiments/1/runs?searchFilter=&orderByKey=attributes.start_time&orderByAsc=false&startTime=ALL&lifecycleFilter=Active&modelVersionFilter=All+Runs&datasetsFilter=W10%3D",
+      "capturada": "2026-12-07T01:12:52.004358+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "71490f7ff3f6a585eff7cb3bba8f1e768c8e48ca46c6b9cc463b46dda866efe5",
+      "observacion": "3.5.1 GitHub Docs New Home Experiments Models Prompts Experiments Sales Intelligence - Forecasting Machine learning Runs Models Traces Share Time created State: Active Datasets Sor"
+    },
+    {
+      "archivo": "capturas/09_mlflow_registro.png",
+      "modulo": "MLflow registro",
+      "seccion": 1,
+      "url": "http://127.0.0.1:5000/#/models",
+      "capturada": "2026-12-07T01:12:58.211674+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "fbbcd9b07ea0defad65b0d1180bffcc0a5e1ce1264ee6d17793061e40dab49c2",
+      "observacion": "3.5.1 GitHub Docs New Home Experiments Models Prompts Registered Models Create Model Share and manage machine learning models. Learn more Name Latest version Aliased versions Creat"
+    },
+    {
+      "archivo": "capturas/10_mlflow_champion_v2.png",
+      "modulo": "MLflow Champion V2",
+      "seccion": 1,
+      "url": "http://127.0.0.1:5000/#/models/sales_forecast_model/versions/2",
+      "capturada": "2026-12-07T01:13:04.376612+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "f58765e95ea3b64cdfa550ec98b90cfe402754df323bb66b900695e0666cd016",
+      "observacion": "3.5.1 GitHub Docs New Home Experiments Models Prompts Registered Models sales_forecast_model Version 2 Promote model Registered At : 12/06/2026, 03:21:51 PM Last Modified : 12/06/2"
+    },
+    {
+      "archivo": "capturas/11_mlflow_training_run.png",
+      "modulo": "MLflow entrenamiento",
+      "seccion": 1,
+      "url": "http://127.0.0.1:5000/#/experiments/1/runs/00016d1f1da7435a89744852b998a031",
+      "capturada": "2026-12-07T01:19:15.893551+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "021b7be0972444f5e9d7e4ffc960220ac3b1cf95113018eaebbed46206079626",
+      "observacion": "Datos locales de usuario y ruta ocultados en la captura por privacidad."
+    },
+    {
+      "archivo": "capturas/12_swagger_api.png",
+      "modulo": "Swagger API",
+      "seccion": 1,
+      "url": "http://127.0.0.1:30080/docs",
+      "capturada": "2026-12-07T01:13:17.660338+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "3efac0dfb0902b6e28bdc259ea66fcad4caa79b76709088ef53427522da3d648",
+      "observacion": "Sales Intelligence MLOps API  1.0.0  OAS 3.1 /openapi.json  Servicio de inferencia para la prediccion diaria de ventas por sucursal y familia.  default GET / Inicio GET /health Hea"
+    },
+    {
+      "archivo": "capturas/14_mlflow_monitoreo_corregido.png",
+      "modulo": "MLflow ejecución monitoreo corregido",
+      "seccion": 1,
+      "url": "http://127.0.0.1:5000/#/experiments/2/runs/a2506930ad9643c49007c9998596c3ad",
+      "capturada": "2026-12-07T01:19:26.063907+00:00",
+      "resolucion": "1920x1080",
+      "sha256": "1f4efa3043afbc0fb57fbc5f998ff0b90c823703cee4eb5bebff0e55acb1c3a4",
+      "observacion": "Datos locales de usuario y ruta ocultados en la captura por privacidad."
+    },
+    {
+      "archivo": "capturas/13_mlflow_monitoreo_ejecuciones.png",
+      "modulo": "MLflow ejecuciones monitoreo",
+      "seccion": 1,
+      "resolucion": "1920x1080",
+      "url": "http://127.0.0.1:5000/#/experiments/2/runs?searchFilter=&orderByKey=attributes.start_time&orderByAsc=false&startTime=ALL&lifecycleFilter=Active&modelVersionFilter=All+Runs&datasetsFilter=W10%3D",
+      "capturada": "2026-12-07T01:19:36.221195+00:00",
+      "sha256": "58689eb3784085dbcf54475a185331a3983cbe500f3de4296620d05e9d2b5185",
+      "observacion": "Datos locales de usuario y ruta ocultados en la captura por privacidad."
+    }
+  ],
+  "errores": [],
+  "limite_secciones_por_modulo": 12
+}

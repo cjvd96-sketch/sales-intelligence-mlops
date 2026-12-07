@@ -1,0 +1,4 @@
+
+insertar_diagrama('01_arquitectura','Arquitectura integral','Representación conceptual basada en el proyecto; las relaciones no constituyen por sí mismas una medición empírica.')
+
+insertar_diagrama('02_ciclo','Ciclo de vida','Representación conceptual basada en el proyecto; las relaciones no constituyen por sí mismas una medición empírica.')

@@ -1,0 +1,23 @@
+{
+  "dependencias_aisladas": [
+    {
+      "ruta": "scripts/deps",
+      "archivos": 436,
+      "bytes": 12247283
+    },
+    {
+      "ruta": "scripts/playwright_env",
+      "archivos": 636,
+      "bytes": 103329640
+    },
+    {
+      "ruta": "scripts/__pycache__",
+      "archivos": 6,
+      "bytes": 255547
+    }
+  ],
+  "archivos_mayores_20_MiB_fuera_dependencias": [],
+  "bloqueos_o_temporales_fuera_dependencias": [],
+  "coincidencias_patrones_limitados_sin_valores": [],
+  "limitacion": "La búsqueda por patrones no garantiza ausencia de secretos ni inspecciona todos los binarios o imágenes; se excluyeron dependencias."
+}

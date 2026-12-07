@@ -1,0 +1,371 @@
+{
+  "figura_1": [
+    "reports\\informe_final\\diagramas\\01_arquitectura.png"
+  ],
+  "figura_2": [
+    "reports\\informe_final\\diagramas\\02_ciclo.png"
+  ],
+  "figura_3": [
+    "reports\\figures\\03_estacionalidad_mensual.png"
+  ],
+  "figura_4": [
+    "reports\\figures\\07_pareto_familias.png"
+  ],
+  "tabla_1": [
+    "reports/metrics/07_ranking_sucursales_train.csv"
+  ],
+  "tabla_2": [
+    "reports/metrics/08_ranking_familias_train.csv"
+  ],
+  "figura_5": [
+    "reports\\figures\\04_patron_semanal_ventas.png"
+  ],
+  "figura_6": [
+    "reports\\figures\\08_comportamiento_promocional.png"
+  ],
+  "tabla_3": [
+    "reports/metrics/22_datasets_ml.csv"
+  ],
+  "tabla_4": [
+    "feature_schema.json y notebooks/02_preparacion_features.ipynb"
+  ],
+  "figura_7": [
+    "reports\\informe_final\\diagramas\\03_entrenamiento.png"
+  ],
+  "tabla_5": [
+    "reports/metrics/25_comparacion_modelos.csv y 28_evaluacion_final.csv"
+  ],
+  "tabla_6": [
+    "reports/metrics/56_comparacion_desempeno_predictivo.csv"
+  ],
+  "tabla_7": [
+    "reports/metrics/29_evaluacion_familias.csv"
+  ],
+  "figura_8": [
+    "reports\\figures\\14_ventas_reales_vs_predichas.png"
+  ],
+  "tabla_8": [
+    "reports/metrics/25_comparacion_modelos.csv"
+  ],
+  "tabla_9": [
+    "reports/metrics/26_evaluacion_tecnica.csv"
+  ],
+  "figura_9": [
+    "reports\\figures\\13_evaluacion_tecnica_finalistas.png"
+  ],
+  "tabla_10": [
+    "model_manifest.json y reports/monitoring/20261207T003010360971Z/summary.json"
+  ],
+  "tabla_11": [
+    "src/api.py y README.md"
+  ],
+  "figura_10": [
+    "reports\\informe_final\\diagramas\\04_inferencia.png"
+  ],
+  "tabla_12": [
+    "Dockerfile, k8s/deployment.yaml y k8s/service.yaml"
+  ],
+  "figura_11": [
+    "reports\\informe_final\\diagramas\\05_kubernetes.png"
+  ],
+  "tabla_13": [
+    "docs/evidencias/kubernetes_load_balancing.json, kubernetes_self_healing.json y kubernetes_scaling.json"
+  ],
+  "figura_12": [
+    "reports\\figures\\16_balanceo_carga_kubernetes.png"
+  ],
+  "tabla_14": [
+    "reports/metrics/36_balanceo_carga_pods.csv"
+  ],
+  "tabla_15": [
+    "reports/metrics/40_resumen_escalamiento.csv"
+  ],
+  "figura_13": [
+    "reports\\figures\\24_evolucion_wape_monitoreo.png"
+  ],
+  "tabla_16": [
+    "monitoring/monitoring_policy.json"
+  ],
+  "tabla_17": [
+    "reports/metrics/51_comparacion_drift_estacional.csv"
+  ],
+  "figura_14": [
+    "reports\\informe_final\\diagramas\\06_monitoreo.png"
+  ],
+  "tabla_18": [
+    "reports/metrics/67_resumen_motor_alertas.csv"
+  ],
+  "tabla_19": [
+    "notebooks/04_monitoreo_drift.ipynb y reports/monitoring/20261207T003010360971Z/summary.json"
+  ],
+  "figura_15": [
+    "reports\\figures\\22_comparacion_drift_estacional.png"
+  ],
+  "figura_16": [
+    "reports\\informe_final\\diagramas\\07_alertas.png"
+  ],
+  "figura_17": [
+    "reports\\informe_final\\diagramas\\08_politica.png"
+  ],
+  "figura_18": [
+    "reports\\informe_final\\capturas\\01_resumen_ejecutivo_01.png"
+  ],
+  "figura_19": [
+    "reports\\informe_final\\capturas\\02_analisis_ventas_01.png"
+  ],
+  "figura_20": [
+    "reports\\informe_final\\capturas\\03_prediccion_ventas_01.png"
+  ],
+  "figura_21": [
+    "reports\\informe_final\\capturas\\04_data_drift_01.png"
+  ],
+  "figura_22": [
+    "reports\\informe_final\\capturas\\05_concept_drift_01.png"
+  ],
+  "figura_23": [
+    "reports\\informe_final\\capturas\\06_alertas_comerciales_01.png"
+  ],
+  "figura_24": [
+    "reports\\informe_final\\capturas\\07_infraestructura_mlops_01.png"
+  ],
+  "figura_25": [
+    "reports\\informe_final\\diagramas\\09_streamlit.png"
+  ],
+  "figura_26": [
+    "reports\\informe_final\\capturas\\03_prediccion_ventas_02.png"
+  ],
+  "figura_27": [
+    "reports\\informe_final\\capturas\\07_infraestructura_mlops_05.png"
+  ],
+  "figura_28": [
+    "reports\\informe_final\\capturas\\10_mlflow_champion_v2.png"
+  ],
+  "figura_29": [
+    "reports\\informe_final\\capturas\\12_swagger_api.png"
+  ],
+  "tabla_20": [
+    "reports/metrics/75_pruebas_integrales.xml"
+  ],
+  "capitulos": {
+    "1-3": [
+      "README.md",
+      "model_manifest.json",
+      "monitoring/monitoring_policy.json"
+    ],
+    "4-6": [
+      "notebooks/01_exploracion_ventas.ipynb",
+      "notebooks/02_preparacion_features.ipynb",
+      "notebooks/03_entrenamiento_mlflow.ipynb",
+      "reports/metrics/01_calidad_datos.csv",
+      "reports/metrics/25_comparacion_modelos.csv"
+    ],
+    "7-10": [
+      "model_manifest.json",
+      "src/api.py",
+      "Dockerfile",
+      "k8s/deployment.yaml",
+      "docs/evidencias/"
+    ],
+    "11-12": [
+      "monitoring/monitoring_functions.py",
+      "monitoring/monitoring_policy.json",
+      "reports/monitoring/20261207T003010360971Z/summary.json"
+    ],
+    "13-17": [
+      "frontend/views/",
+      "tests/",
+      "reports/metrics/75_pruebas_integrales.xml",
+      "README.md"
+    ]
+  },
+  "inventario_disponible": [
+    "reports/metrics/.gitkeep",
+    "reports/metrics/01_calidad_datos.csv",
+    "reports/metrics/02_registros_duplicados.csv",
+    "reports/metrics/03_resumen_comercial.csv",
+    "reports/metrics/04_estadistica_descriptiva.csv",
+    "reports/metrics/05_resumen_nulos.csv",
+    "reports/metrics/06_ventas_anuales.csv",
+    "reports/metrics/07_ranking_sucursales_train.csv",
+    "reports/metrics/08_ranking_familias_train.csv",
+    "reports/metrics/09_alcance_modelo.csv",
+    "reports/metrics/10_continuidad_series.csv",
+    "reports/metrics/11_distribucion_periodos.csv",
+    "reports/metrics/12_resumen_promociones.csv",
+    "reports/metrics/13_resumen_extremos.csv",
+    "reports/metrics/14_variables_temporales.csv",
+    "reports/metrics/15_resumen_feriados.csv",
+    "reports/metrics/16_feriados_ciudad.csv",
+    "reports/metrics/17_features_historicas.csv",
+    "reports/metrics/18_tratamiento_registros.csv",
+    "reports/metrics/19_comparacion_nulos.csv",
+    "reports/metrics/20_validacion_lags.csv",
+    "reports/metrics/21_validacion_ventanas.csv",
+    "reports/metrics/22_datasets_ml.csv",
+    "reports/metrics/23_resumen_entrenamiento.csv",
+    "reports/metrics/24_preprocesamiento.csv",
+    "reports/metrics/25_comparacion_modelos.csv",
+    "reports/metrics/26_evaluacion_tecnica.csv",
+    "reports/metrics/27_model_registry.csv",
+    "reports/metrics/28_evaluacion_final.csv",
+    "reports/metrics/29_evaluacion_familias.csv",
+    "reports/metrics/30_predicciones_test.csv",
+    "reports/metrics/31_ventas_diarias_test.csv",
+    "reports/metrics/32_resumen_modelo_final.csv",
+    "reports/metrics/33_pruebas_api.xml",
+    "reports/metrics/34_pruebas_api_docker.xml",
+    "reports/metrics/35_solicitudes_kubernetes.csv",
+    "reports/metrics/36_balanceo_carga_pods.csv",
+    "reports/metrics/37_pruebas_api_kubernetes.xml",
+    "reports/metrics/38_prueba_autorreparacion.csv",
+    "reports/metrics/39_prueba_escalamiento.csv",
+    "reports/metrics/40_resumen_escalamiento.csv",
+    "reports/metrics/41_perfil_numerico_referencia.csv",
+    "reports/metrics/42_perfil_categorico_referencia.csv",
+    "reports/metrics/43_distribuciones_referencia.csv",
+    "reports/metrics/44_calidad_referencia.csv",
+    "reports/metrics/45_validacion_funciones_psi.csv",
+    "reports/metrics/46_data_drift_real.csv",
+    "reports/metrics/47_resumen_data_drift_real.csv",
+    "reports/metrics/48_grupos_comerciales_drift.csv",
+    "reports/metrics/49_referencia_estacional.csv",
+    "reports/metrics/50_data_drift_estacional.csv",
+    "reports/metrics/51_comparacion_drift_estacional.csv",
+    "reports/metrics/52_alertas_comerciales_drift.csv",
+    "reports/metrics/53_resumen_simulacion_promocional.csv",
+    "reports/metrics/54_data_drift_simulado.csv",
+    "reports/metrics/55_resultados_simulacion_promociones.csv",
+    "reports/metrics/56_comparacion_desempeno_predictivo.csv",
+    "reports/metrics/57_resumen_concept_drift_real.csv",
+    "reports/metrics/58_monitoreo_predictivo_diario.csv",
+    "reports/metrics/59_concept_drift_simulado.csv",
+    "reports/metrics/60_alertas_por_sucursal.csv",
+    "reports/metrics/61_alertas_por_familia.csv",
+    "reports/metrics/62_alertas_series_comerciales.csv",
+    "reports/metrics/63_series_prioritarias.csv",
+    "reports/metrics/64_alertas_temporales.csv",
+    "reports/metrics/65_resumen_alertas_temporales.csv",
+    "reports/metrics/66_motor_integrado_alertas.csv",
+    "reports/metrics/67_resumen_motor_alertas.csv",
+    "reports/metrics/68_persistencia_temporal.csv",
+    "reports/metrics/69_decision_reentrenamiento.csv",
+    "reports/metrics/70_validacion_politica.csv",
+    "reports/metrics/71_runs_simulados_mlflow.csv",
+    "reports/metrics/72_validacion_runs_monitoreo.csv",
+    "reports/metrics/73_pruebas_monitoreo.xml",
+    "reports/metrics/74_importancia_predictores.csv",
+    "reports/metrics/75_pruebas_integrales.xml",
+    "reports/figures/.gitkeep",
+    "reports/figures/01_evolucion_mensual_ventas.png",
+    "reports/figures/02_evolucion_anual_ventas.png",
+    "reports/figures/03_estacionalidad_mensual.png",
+    "reports/figures/04_patron_semanal_ventas.png",
+    "reports/figures/05_top_sucursales.png",
+    "reports/figures/06_top_familias.png",
+    "reports/figures/07_pareto_familias.png",
+    "reports/figures/08_comportamiento_promocional.png",
+    "reports/figures/09_distribucion_log_ventas.png",
+    "reports/figures/10_boxplot_familias.png",
+    "reports/figures/11_comparacion_random_forest.png",
+    "reports/figures/12_comparacion_general_wape.png",
+    "reports/figures/13_evaluacion_tecnica_finalistas.png",
+    "reports/figures/14_ventas_reales_vs_predichas.png",
+    "reports/figures/15_wape_por_familia.png",
+    "reports/figures/16_balanceo_carga_kubernetes.png",
+    "reports/figures/17_latencia_pods_kubernetes.png",
+    "reports/figures/18_escalamiento_kubernetes.png",
+    "reports/figures/19_tiempos_escalamiento.png",
+    "reports/figures/20_data_drift_real_psi.png",
+    "reports/figures/21_clasificacion_data_drift.png",
+    "reports/figures/22_comparacion_drift_estacional.png",
+    "reports/figures/23_simulacion_data_drift_promociones.png",
+    "reports/figures/24_evolucion_wape_monitoreo.png",
+    "reports/figures/25_ventas_reales_predichas_monitoreo.png",
+    "reports/figures/26_simulacion_concept_drift.png",
+    "reports/figures/27_mapa_calor_degradacion_predictiva.png",
+    "reports/figures/28_cumplimiento_ventas_familia.png",
+    "reports/figures/29_motor_integrado_alertas.png",
+    "reports/monitoring/20261207T003010360971Z/alertas_familia.csv",
+    "reports/monitoring/20261207T003010360971Z/alertas_series.csv",
+    "reports/monitoring/20261207T003010360971Z/alertas_sucursal.csv",
+    "reports/monitoring/20261207T003010360971Z/alertas_temporales.csv",
+    "reports/monitoring/20261207T003010360971Z/comparacion_drift.csv",
+    "reports/monitoring/20261207T003010360971Z/data_drift_estacional.csv",
+    "reports/monitoring/20261207T003010360971Z/data_drift_general.csv",
+    "reports/monitoring/20261207T003010360971Z/monitoreo_diario.csv",
+    "reports/monitoring/20261207T003010360971Z/motor_alertas.csv",
+    "reports/monitoring/20261207T003010360971Z/persistencia_temporal.csv",
+    "reports/monitoring/20261207T003010360971Z/predicciones.parquet",
+    "reports/monitoring/20261207T003010360971Z/resumen_ejecutivo.csv",
+    "reports/monitoring/20261207T003010360971Z/summary.json",
+    "docs/evidencias/.gitkeep",
+    "docs/evidencias/automated_monitoring_latest.json",
+    "docs/evidencias/docker_container.txt",
+    "docs/evidencias/docker_image.txt",
+    "docs/evidencias/docker_logs.txt",
+    "docs/evidencias/docker_model_info.json",
+    "docs/evidencias/docker_resources.txt",
+    "docs/evidencias/kubernetes_deployment.txt",
+    "docs/evidencias/kubernetes_deployment_details.txt",
+    "docs/evidencias/kubernetes_endpoints.txt",
+    "docs/evidencias/kubernetes_final_status.txt",
+    "docs/evidencias/kubernetes_load_balancing.json",
+    "docs/evidencias/kubernetes_model_info.json",
+    "docs/evidencias/kubernetes_scale_down.txt",
+    "docs/evidencias/kubernetes_scale_up.txt",
+    "docs/evidencias/kubernetes_scaling.json",
+    "docs/evidencias/kubernetes_self_healing.json",
+    "docs/evidencias/kubernetes_self_healing_pods.txt",
+    "docs/evidencias/mlflow_monitoring_summary.json",
+    "docs/evidencias/monitoring_decision.json",
+    "notebooks/.gitkeep",
+    "notebooks/01_exploracion_ventas.ipynb",
+    "notebooks/02_preparacion_features.ipynb",
+    "notebooks/03_entrenamiento_mlflow.ipynb",
+    "notebooks/04_monitoreo_drift.ipynb",
+    "src/.gitkeep",
+    "src/api.py",
+    "src/model_loader.py",
+    "src/predict.py",
+    "src/schemas.py",
+    "src/update_manifest.py",
+    "src/__init__.py",
+    "monitoring/.gitkeep",
+    "monitoring/export_functions.py",
+    "monitoring/monitoring_functions.py",
+    "monitoring/monitoring_policy.json",
+    "monitoring/run_monitoring.py",
+    "monitoring/__init__.py",
+    "frontend/.gitkeep",
+    "frontend/app.py",
+    "frontend/requirements.txt",
+    "frontend/.streamlit/config.toml",
+    "frontend/components/api_client.py",
+    "frontend/components/data_loader.py",
+    "frontend/components/styles.py",
+    "frontend/components/__init__.py",
+    "frontend/views/alerts.py",
+    "frontend/views/concept_drift.py",
+    "frontend/views/data_drift.py",
+    "frontend/views/executive.py",
+    "frontend/views/forecast.py",
+    "frontend/views/infrastructure.py",
+    "frontend/views/sales.py",
+    "frontend/views/__init__.py",
+    "k8s/.gitkeep",
+    "k8s/configmap.yaml",
+    "k8s/deployment.yaml",
+    "k8s/namespace.yaml",
+    "k8s/service.yaml",
+    "tests/.gitkeep",
+    "tests/check_api_http.py",
+    "tests/check_inference.py",
+    "tests/check_load_balancing.py",
+    "tests/check_promotion_sensitivity.py",
+    "tests/check_scaling.py",
+    "tests/check_self_healing.py",
+    "tests/test_api.py",
+    "tests/test_monitoring.py"
+  ],
+  "nota": "Inventario de fuentes disponibles; no equivale a lectura exhaustiva ni verificación independiente de cada archivo."
+}

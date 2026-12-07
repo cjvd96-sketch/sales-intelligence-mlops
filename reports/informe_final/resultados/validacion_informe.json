@@ -1,0 +1,38 @@
+{
+  "exitosas": {
+    "docx_zip_integro": true,
+    "abre_con_python_docx": true,
+    "imagenes_incrustadas": 5,
+    "capitulos": 17,
+    "tablas": 5,
+    "figuras": 5,
+    "pruebas_xml": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "54",
+      "time": "6.082",
+      "timestamp": "2026-12-06T20:43:57.411684-04:00",
+      "hostname": "DESKTOP-6DKE5R5"
+    },
+    "monitoreo_alertas": 19,
+    "modelo_version": "2"
+  },
+  "pendientes": [
+    "Revisión humana de contenido y presentación",
+    "Renderizado y revisión visual de todas las páginas",
+    "Comprobación integral independiente de todas las fuentes y referencias",
+    "Capturas de las siete páginas Streamlit",
+    "Diagramas originales solicitados",
+    "Actualización y validación visual de índices de Word"
+  ],
+  "no_aplicables": [
+    "Reentrenamiento",
+    "Reinicio de servicios",
+    "Commit y push"
+  ],
+  "limitaciones": [
+    "Se genera una síntesis y no se ha verificado toda la amplitud solicitada; ver resultado de generación."
+  ]
+}

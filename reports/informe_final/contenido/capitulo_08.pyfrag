@@ -1,0 +1,4 @@
+table('Endpoints de FastAPI',['Método','Ruta','Propósito'],[['GET','/','Información'],['GET','/health','Salud'],['GET','/model-info','Modelo y trazabilidad'],['GET','/schema','Esquema de entrada'],['POST','/predict','Predicción individual'],['POST','/predict/batch','Predicción por lote']],'src/api.py y README.md')
+para('La validación de esquema y el manejo de entradas inválidas son parte del contrato del servicio; una respuesta correcta no garantiza calidad de los predictores. La documentación Swagger expone este contrato (FastAPI, s. f.). Docker empaqueta la API y sus dependencias; Kubernetes reconcilia réplicas y expone el servicio (Docker, s. f.; Kubernetes, s. f.).')
+
+insertar_diagrama('04_inferencia','Flujo de inferencia','Representación conceptual basada en el proyecto; las relaciones no constituyen por sí mismas una medición empírica.')

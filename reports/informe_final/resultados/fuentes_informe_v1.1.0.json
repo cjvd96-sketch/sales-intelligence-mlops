@@ -1,0 +1,983 @@
+{
+  "figura_1": [
+    "reports\\figures\\03_estacionalidad_mensual.png"
+  ],
+  "figura_2": [
+    "reports\\figures\\07_pareto_familias.png"
+  ],
+  "tabla_1": [
+    "reports/metrics/22_datasets_ml.csv"
+  ],
+  "tabla_2": [
+    "reports/metrics/25_comparacion_modelos.csv y 28_evaluacion_final.csv"
+  ],
+  "tabla_3": [
+    "reports/metrics/56_comparacion_desempeno_predictivo.csv"
+  ],
+  "tabla_4": [
+    "reports/metrics/29_evaluacion_familias.csv"
+  ],
+  "figura_3": [
+    "reports\\figures\\14_ventas_reales_vs_predichas.png"
+  ],
+  "tabla_5": [
+    "docs/evidencias/kubernetes_load_balancing.json, kubernetes_self_healing.json y kubernetes_scaling.json"
+  ],
+  "figura_4": [
+    "reports\\figures\\16_balanceo_carga_kubernetes.png"
+  ],
+  "figura_5": [
+    "reports\\figures\\24_evolucion_wape_monitoreo.png"
+  ],
+  "tabla_6": [
+    "reports/metrics/07_ranking_sucursales_train.csv"
+  ],
+  "tabla_7": [
+    "reports/metrics/08_ranking_familias_train.csv"
+  ],
+  "figura_6": [
+    "reports\\figures\\04_patron_semanal_ventas.png"
+  ],
+  "figura_7": [
+    "reports\\figures\\08_comportamiento_promocional.png"
+  ],
+  "tabla_8": [
+    "feature_schema.json y notebooks/02_preparacion_features.ipynb"
+  ],
+  "tabla_9": [
+    "reports/metrics/25_comparacion_modelos.csv"
+  ],
+  "tabla_10": [
+    "reports/metrics/26_evaluacion_tecnica.csv"
+  ],
+  "figura_8": [
+    "reports\\figures\\13_evaluacion_tecnica_finalistas.png"
+  ],
+  "tabla_11": [
+    "model_manifest.json y reports/monitoring/20261207T003010360971Z/summary.json"
+  ],
+  "tabla_12": [
+    "src/api.py y README.md"
+  ],
+  "tabla_13": [
+    "Dockerfile, k8s/deployment.yaml y k8s/service.yaml"
+  ],
+  "tabla_14": [
+    "reports/metrics/36_balanceo_carga_pods.csv"
+  ],
+  "tabla_15": [
+    "reports/metrics/40_resumen_escalamiento.csv"
+  ],
+  "tabla_16": [
+    "monitoring/monitoring_policy.json"
+  ],
+  "tabla_17": [
+    "reports/metrics/51_comparacion_drift_estacional.csv"
+  ],
+  "tabla_18": [
+    "reports/metrics/67_resumen_motor_alertas.csv"
+  ],
+  "tabla_19": [
+    "notebooks/04_monitoreo_drift.ipynb y reports/monitoring/20261207T003010360971Z/summary.json"
+  ],
+  "figura_9": [
+    "reports\\figures\\22_comparacion_drift_estacional.png"
+  ],
+  "figura_10": [
+    "reports\\figures\\24_evolucion_wape_monitoreo.png"
+  ],
+  "figura_11": [
+    "reports\\informe_final\\capturas\\01_resumen_ejecutivo_01.png"
+  ],
+  "figura_12": [
+    "reports\\informe_final\\capturas\\02_analisis_ventas_01.png"
+  ],
+  "figura_13": [
+    "reports\\informe_final\\capturas\\03_prediccion_ventas_01.png"
+  ],
+  "figura_14": [
+    "reports\\informe_final\\capturas\\04_data_drift_01.png"
+  ],
+  "figura_15": [
+    "reports\\informe_final\\capturas\\05_concept_drift_01.png"
+  ],
+  "figura_16": [
+    "reports\\informe_final\\capturas\\06_alertas_comerciales_01.png"
+  ],
+  "figura_17": [
+    "reports\\informe_final\\capturas\\07_infraestructura_mlops_01.png"
+  ],
+  "tabla_20": [
+    "reports/metrics/75_pruebas_integrales.xml"
+  ],
+  "figura_18": [
+    "reports\\informe_final\\diagramas\\01_arquitectura.png"
+  ],
+  "figura_19": [
+    "reports\\informe_final\\diagramas\\02_ciclo.png"
+  ],
+  "figura_20": [
+    "reports\\informe_final\\diagramas\\03_entrenamiento.png"
+  ],
+  "figura_21": [
+    "reports\\informe_final\\diagramas\\04_inferencia.png"
+  ],
+  "figura_22": [
+    "reports\\informe_final\\diagramas\\05_kubernetes.png"
+  ],
+  "figura_23": [
+    "reports\\informe_final\\diagramas\\06_monitoreo.png"
+  ],
+  "figura_24": [
+    "reports\\informe_final\\diagramas\\07_alertas.png"
+  ],
+  "figura_25": [
+    "reports\\informe_final\\diagramas\\08_politica.png"
+  ],
+  "figura_26": [
+    "reports\\informe_final\\diagramas\\09_streamlit.png"
+  ],
+  "tabla_21": [
+    "fuentes originales del repositorio"
+  ],
+  "capitulos": {
+    "1-3": [
+      "README.md",
+      "model_manifest.json",
+      "monitoring/monitoring_policy.json"
+    ],
+    "4-6": [
+      "notebooks/01_exploracion_ventas.ipynb",
+      "notebooks/02_preparacion_features.ipynb",
+      "notebooks/03_entrenamiento_mlflow.ipynb",
+      "reports/metrics/01_calidad_datos.csv",
+      "reports/metrics/25_comparacion_modelos.csv"
+    ],
+    "7-10": [
+      "model_manifest.json",
+      "src/api.py",
+      "Dockerfile",
+      "k8s/deployment.yaml",
+      "docs/evidencias/"
+    ],
+    "11-12": [
+      "monitoring/monitoring_functions.py",
+      "monitoring/monitoring_policy.json",
+      "reports/monitoring/20261207T003010360971Z/summary.json"
+    ],
+    "13-17": [
+      "frontend/views/",
+      "tests/",
+      "reports/metrics/75_pruebas_integrales.xml",
+      "README.md"
+    ]
+  },
+  "inventario_disponible": [
+    "reports/metrics/.gitkeep",
+    "reports/metrics/01_calidad_datos.csv",
+    "reports/metrics/02_registros_duplicados.csv",
+    "reports/metrics/03_resumen_comercial.csv",
+    "reports/metrics/04_estadistica_descriptiva.csv",
+    "reports/metrics/05_resumen_nulos.csv",
+    "reports/metrics/06_ventas_anuales.csv",
+    "reports/metrics/07_ranking_sucursales_train.csv",
+    "reports/metrics/08_ranking_familias_train.csv",
+    "reports/metrics/09_alcance_modelo.csv",
+    "reports/metrics/10_continuidad_series.csv",
+    "reports/metrics/11_distribucion_periodos.csv",
+    "reports/metrics/12_resumen_promociones.csv",
+    "reports/metrics/13_resumen_extremos.csv",
+    "reports/metrics/14_variables_temporales.csv",
+    "reports/metrics/15_resumen_feriados.csv",
+    "reports/metrics/16_feriados_ciudad.csv",
+    "reports/metrics/17_features_historicas.csv",
+    "reports/metrics/18_tratamiento_registros.csv",
+    "reports/metrics/19_comparacion_nulos.csv",
+    "reports/metrics/20_validacion_lags.csv",
+    "reports/metrics/21_validacion_ventanas.csv",
+    "reports/metrics/22_datasets_ml.csv",
+    "reports/metrics/23_resumen_entrenamiento.csv",
+    "reports/metrics/24_preprocesamiento.csv",
+    "reports/metrics/25_comparacion_modelos.csv",
+    "reports/metrics/26_evaluacion_tecnica.csv",
+    "reports/metrics/27_model_registry.csv",
+    "reports/metrics/28_evaluacion_final.csv",
+    "reports/metrics/29_evaluacion_familias.csv",
+    "reports/metrics/30_predicciones_test.csv",
+    "reports/metrics/31_ventas_diarias_test.csv",
+    "reports/metrics/32_resumen_modelo_final.csv",
+    "reports/metrics/33_pruebas_api.xml",
+    "reports/metrics/34_pruebas_api_docker.xml",
+    "reports/metrics/35_solicitudes_kubernetes.csv",
+    "reports/metrics/36_balanceo_carga_pods.csv",
+    "reports/metrics/37_pruebas_api_kubernetes.xml",
+    "reports/metrics/38_prueba_autorreparacion.csv",
+    "reports/metrics/39_prueba_escalamiento.csv",
+    "reports/metrics/40_resumen_escalamiento.csv",
+    "reports/metrics/41_perfil_numerico_referencia.csv",
+    "reports/metrics/42_perfil_categorico_referencia.csv",
+    "reports/metrics/43_distribuciones_referencia.csv",
+    "reports/metrics/44_calidad_referencia.csv",
+    "reports/metrics/45_validacion_funciones_psi.csv",
+    "reports/metrics/46_data_drift_real.csv",
+    "reports/metrics/47_resumen_data_drift_real.csv",
+    "reports/metrics/48_grupos_comerciales_drift.csv",
+    "reports/metrics/49_referencia_estacional.csv",
+    "reports/metrics/50_data_drift_estacional.csv",
+    "reports/metrics/51_comparacion_drift_estacional.csv",
+    "reports/metrics/52_alertas_comerciales_drift.csv",
+    "reports/metrics/53_resumen_simulacion_promocional.csv",
+    "reports/metrics/54_data_drift_simulado.csv",
+    "reports/metrics/55_resultados_simulacion_promociones.csv",
+    "reports/metrics/56_comparacion_desempeno_predictivo.csv",
+    "reports/metrics/57_resumen_concept_drift_real.csv",
+    "reports/metrics/58_monitoreo_predictivo_diario.csv",
+    "reports/metrics/59_concept_drift_simulado.csv",
+    "reports/metrics/60_alertas_por_sucursal.csv",
+    "reports/metrics/61_alertas_por_familia.csv",
+    "reports/metrics/62_alertas_series_comerciales.csv",
+    "reports/metrics/63_series_prioritarias.csv",
+    "reports/metrics/64_alertas_temporales.csv",
+    "reports/metrics/65_resumen_alertas_temporales.csv",
+    "reports/metrics/66_motor_integrado_alertas.csv",
+    "reports/metrics/67_resumen_motor_alertas.csv",
+    "reports/metrics/68_persistencia_temporal.csv",
+    "reports/metrics/69_decision_reentrenamiento.csv",
+    "reports/metrics/70_validacion_politica.csv",
+    "reports/metrics/71_runs_simulados_mlflow.csv",
+    "reports/metrics/72_validacion_runs_monitoreo.csv",
+    "reports/metrics/73_pruebas_monitoreo.xml",
+    "reports/metrics/74_importancia_predictores.csv",
+    "reports/metrics/75_pruebas_integrales.xml",
+    "reports/figures/.gitkeep",
+    "reports/figures/01_evolucion_mensual_ventas.png",
+    "reports/figures/02_evolucion_anual_ventas.png",
+    "reports/figures/03_estacionalidad_mensual.png",
+    "reports/figures/04_patron_semanal_ventas.png",
+    "reports/figures/05_top_sucursales.png",
+    "reports/figures/06_top_familias.png",
+    "reports/figures/07_pareto_familias.png",
+    "reports/figures/08_comportamiento_promocional.png",
+    "reports/figures/09_distribucion_log_ventas.png",
+    "reports/figures/10_boxplot_familias.png",
+    "reports/figures/11_comparacion_random_forest.png",
+    "reports/figures/12_comparacion_general_wape.png",
+    "reports/figures/13_evaluacion_tecnica_finalistas.png",
+    "reports/figures/14_ventas_reales_vs_predichas.png",
+    "reports/figures/15_wape_por_familia.png",
+    "reports/figures/16_balanceo_carga_kubernetes.png",
+    "reports/figures/17_latencia_pods_kubernetes.png",
+    "reports/figures/18_escalamiento_kubernetes.png",
+    "reports/figures/19_tiempos_escalamiento.png",
+    "reports/figures/20_data_drift_real_psi.png",
+    "reports/figures/21_clasificacion_data_drift.png",
+    "reports/figures/22_comparacion_drift_estacional.png",
+    "reports/figures/23_simulacion_data_drift_promociones.png",
+    "reports/figures/24_evolucion_wape_monitoreo.png",
+    "reports/figures/25_ventas_reales_predichas_monitoreo.png",
+    "reports/figures/26_simulacion_concept_drift.png",
+    "reports/figures/27_mapa_calor_degradacion_predictiva.png",
+    "reports/figures/28_cumplimiento_ventas_familia.png",
+    "reports/figures/29_motor_integrado_alertas.png",
+    "reports/monitoring/20261207T003010360971Z/alertas_familia.csv",
+    "reports/monitoring/20261207T003010360971Z/alertas_series.csv",
+    "reports/monitoring/20261207T003010360971Z/alertas_sucursal.csv",
+    "reports/monitoring/20261207T003010360971Z/alertas_temporales.csv",
+    "reports/monitoring/20261207T003010360971Z/comparacion_drift.csv",
+    "reports/monitoring/20261207T003010360971Z/data_drift_estacional.csv",
+    "reports/monitoring/20261207T003010360971Z/data_drift_general.csv",
+    "reports/monitoring/20261207T003010360971Z/monitoreo_diario.csv",
+    "reports/monitoring/20261207T003010360971Z/motor_alertas.csv",
+    "reports/monitoring/20261207T003010360971Z/persistencia_temporal.csv",
+    "reports/monitoring/20261207T003010360971Z/predicciones.parquet",
+    "reports/monitoring/20261207T003010360971Z/resumen_ejecutivo.csv",
+    "reports/monitoring/20261207T003010360971Z/summary.json",
+    "docs/evidencias/.gitkeep",
+    "docs/evidencias/automated_monitoring_latest.json",
+    "docs/evidencias/docker_container.txt",
+    "docs/evidencias/docker_image.txt",
+    "docs/evidencias/docker_logs.txt",
+    "docs/evidencias/docker_model_info.json",
+    "docs/evidencias/docker_resources.txt",
+    "docs/evidencias/kubernetes_deployment.txt",
+    "docs/evidencias/kubernetes_deployment_details.txt",
+    "docs/evidencias/kubernetes_endpoints.txt",
+    "docs/evidencias/kubernetes_final_status.txt",
+    "docs/evidencias/kubernetes_load_balancing.json",
+    "docs/evidencias/kubernetes_model_info.json",
+    "docs/evidencias/kubernetes_scale_down.txt",
+    "docs/evidencias/kubernetes_scale_up.txt",
+    "docs/evidencias/kubernetes_scaling.json",
+    "docs/evidencias/kubernetes_self_healing.json",
+    "docs/evidencias/kubernetes_self_healing_pods.txt",
+    "docs/evidencias/mlflow_monitoring_summary.json",
+    "docs/evidencias/monitoring_decision.json",
+    "notebooks/.gitkeep",
+    "notebooks/01_exploracion_ventas.ipynb",
+    "notebooks/02_preparacion_features.ipynb",
+    "notebooks/03_entrenamiento_mlflow.ipynb",
+    "notebooks/04_monitoreo_drift.ipynb",
+    "src/.gitkeep",
+    "src/api.py",
+    "src/model_loader.py",
+    "src/predict.py",
+    "src/schemas.py",
+    "src/update_manifest.py",
+    "src/__init__.py",
+    "monitoring/.gitkeep",
+    "monitoring/export_functions.py",
+    "monitoring/monitoring_functions.py",
+    "monitoring/monitoring_policy.json",
+    "monitoring/run_monitoring.py",
+    "monitoring/__init__.py",
+    "frontend/.gitkeep",
+    "frontend/app.py",
+    "frontend/requirements.txt",
+    "frontend/.streamlit/config.toml",
+    "frontend/components/api_client.py",
+    "frontend/components/data_loader.py",
+    "frontend/components/styles.py",
+    "frontend/components/__init__.py",
+    "frontend/views/alerts.py",
+    "frontend/views/concept_drift.py",
+    "frontend/views/data_drift.py",
+    "frontend/views/executive.py",
+    "frontend/views/forecast.py",
+    "frontend/views/infrastructure.py",
+    "frontend/views/sales.py",
+    "frontend/views/__init__.py",
+    "k8s/.gitkeep",
+    "k8s/configmap.yaml",
+    "k8s/deployment.yaml",
+    "k8s/namespace.yaml",
+    "k8s/service.yaml",
+    "tests/.gitkeep",
+    "tests/check_api_http.py",
+    "tests/check_inference.py",
+    "tests/check_load_balancing.py",
+    "tests/check_promotion_sensitivity.py",
+    "tests/check_scaling.py",
+    "tests/check_self_healing.py",
+    "tests/test_api.py",
+    "tests/test_monitoring.py"
+  ],
+  "nota": "Inventario de fuentes disponibles; no equivale a lectura exhaustiva ni verificación independiente de cada archivo.",
+  "inspeccion_fuentes": [
+    {
+      "ruta": "reports/metrics/01_calidad_datos.csv",
+      "sha256": "6d42ae86f3666bfa09d56157acfb83c19b1c4d7e9db82d489ee9cd28b2e0a74a",
+      "bytes": 1004
+    },
+    {
+      "ruta": "reports/metrics/02_registros_duplicados.csv",
+      "sha256": "3cae63b8427fa1dcf442d445488fab4a26f5e9e6776add612b726b5712d6a4b3",
+      "bytes": 164
+    },
+    {
+      "ruta": "reports/metrics/03_resumen_comercial.csv",
+      "sha256": "588801ac55dfae73c143c017da61f9df788ccc5680dd9650dd2ef2cdd930da9c",
+      "bytes": 356
+    },
+    {
+      "ruta": "reports/metrics/04_estadistica_descriptiva.csv",
+      "sha256": "7b24cb35b384a8c053b9eee45e31d7a9de6986f7939a916c2ef06b1fe727851b",
+      "bytes": 269
+    },
+    {
+      "ruta": "reports/metrics/05_resumen_nulos.csv",
+      "sha256": "7f822e0ed0595074140d737342f66120581ab10c73f70067434b11bc82de1230",
+      "bytes": 195
+    },
+    {
+      "ruta": "reports/metrics/06_ventas_anuales.csv",
+      "sha256": "5f2d7617e69e787110036bcd73e07d586b4cface8849310fea9e608bc6f91cf9",
+      "bytes": 180
+    },
+    {
+      "ruta": "reports/metrics/07_ranking_sucursales_train.csv",
+      "sha256": "0d55344464b565d7305aecc4c6dc35fd014443cb669747bbe69af734a442c708",
+      "bytes": 3099
+    },
+    {
+      "ruta": "reports/metrics/08_ranking_familias_train.csv",
+      "sha256": "c23212400bf67c09dac51502d26e5baa8b0191ad04d03fe80eb3ed55ea36b456",
+      "bytes": 2087
+    },
+    {
+      "ruta": "reports/metrics/09_alcance_modelo.csv",
+      "sha256": "83f9c2a383b624d5ad870ec4cc6e44b4c68f09afc7ff8ad5c985c11bb60f1c60",
+      "bytes": 301
+    },
+    {
+      "ruta": "reports/metrics/10_continuidad_series.csv",
+      "sha256": "64e5de7a00f02057abc5129f17ddb549b15f031e4f473e2696ec45778d78ebdd",
+      "bytes": 4324
+    },
+    {
+      "ruta": "reports/metrics/11_distribucion_periodos.csv",
+      "sha256": "09addda6df35f1f0f6cadcbb6d1790b4d7f3112a26b2efdbf72b4a072f8b0596",
+      "bytes": 279
+    },
+    {
+      "ruta": "reports/metrics/12_resumen_promociones.csv",
+      "sha256": "d9a97f31d4a9dffda8b16013c168856b0583dfa6215e5c92a5edec30f3483267",
+      "bytes": 204
+    },
+    {
+      "ruta": "reports/metrics/13_resumen_extremos.csv",
+      "sha256": "50de0f713736a38e59744d96df4755cefe33994cd5933dce15417a57ac49d7b9",
+      "bytes": 178
+    },
+    {
+      "ruta": "reports/metrics/14_variables_temporales.csv",
+      "sha256": "a0a7f4933549bc3222195a30c95095e8abf7419c38b61e1d6268b1aaae7fcbce",
+      "bytes": 321
+    },
+    {
+      "ruta": "reports/metrics/15_resumen_feriados.csv",
+      "sha256": "a5cb985f1f74230fa0d9fe6f931e10fb9c590d58985018ea6930bb6e2cc6b64a",
+      "bytes": 236
+    },
+    {
+      "ruta": "reports/metrics/16_feriados_ciudad.csv",
+      "sha256": "6926feeff1e7f85907db336acbaca5c2884963801d83fbed641975371e3ac2b4",
+      "bytes": 163
+    },
+    {
+      "ruta": "reports/metrics/17_features_historicas.csv",
+      "sha256": "a5b060698210db89c84df5abd45852c23de649c7c662f48a5abd6ba66a7cdb81",
+      "bytes": 543
+    },
+    {
+      "ruta": "reports/metrics/18_tratamiento_registros.csv",
+      "sha256": "5b6eac38070030d443a35d6c3c8eebd4fa08105c89b12d88827f7b430c0dfcbb",
+      "bytes": 210
+    },
+    {
+      "ruta": "reports/metrics/19_comparacion_nulos.csv",
+      "sha256": "6e935ad568a6a38cf37aeabd611ddbbe9e0f07c8ecf8090bed8f2f34abde0f1b",
+      "bytes": 447
+    },
+    {
+      "ruta": "reports/metrics/20_validacion_lags.csv",
+      "sha256": "4ab11641958f368fb354b0c1e76eacf1e6f6bdb733982c9a3b84883e29fcfdee",
+      "bytes": 136
+    },
+    {
+      "ruta": "reports/metrics/21_validacion_ventanas.csv",
+      "sha256": "3a83ecf93725a35c281485b4161ade3609e7e4b5a86d393a2c9e0cb94b8b9327",
+      "bytes": 186
+    },
+    {
+      "ruta": "reports/metrics/22_datasets_ml.csv",
+      "sha256": "cb6d4e8001a1b340caeebd337fa07bc46c12db86acacbe90cccbdf2e3e9499f9",
+      "bytes": 285
+    },
+    {
+      "ruta": "reports/metrics/23_resumen_entrenamiento.csv",
+      "sha256": "c79ce014e3d31343138e5d513ac421ed1b79a73a490aca03b02376b876963aba",
+      "bytes": 177
+    },
+    {
+      "ruta": "reports/metrics/24_preprocesamiento.csv",
+      "sha256": "6e8cb424086f30c387ef98e7b0daf05a7165f9a9aa722e720c3fe724984a4725",
+      "bytes": 139
+    },
+    {
+      "ruta": "reports/metrics/25_comparacion_modelos.csv",
+      "sha256": "82b44110bf9b98f9ace0a954fcc7c12e8fdc9be271371fcd7a6be78d3016f025",
+      "bytes": 1796
+    },
+    {
+      "ruta": "reports/metrics/26_evaluacion_tecnica.csv",
+      "sha256": "9d5dd1621df1e1792905a3aaf4868339c2bb89ce86334146e0fa6768c1c9fdc5",
+      "bytes": 511
+    },
+    {
+      "ruta": "reports/metrics/27_model_registry.csv",
+      "sha256": "b7bc29eebcba8dccb2934a0206d56aea7538cc3bf117263ddd61218397702479",
+      "bytes": 280
+    },
+    {
+      "ruta": "reports/metrics/28_evaluacion_final.csv",
+      "sha256": "e2547baa6a960281caa7bf9ff1883e5e81c2f7c9a6c612f9b923421a27223247",
+      "bytes": 444
+    },
+    {
+      "ruta": "reports/metrics/29_evaluacion_familias.csv",
+      "sha256": "086f82035a2ebef90b257703f62ab7665e3d66d8f93d2b93f158614dda904fdb",
+      "bytes": 779
+    },
+    {
+      "ruta": "reports/metrics/30_predicciones_test.csv",
+      "sha256": "e09934f2c4e88a906ed237d157ce396f34c414dff9043d5bb74cc10d98144101",
+      "bytes": 545225
+    },
+    {
+      "ruta": "reports/metrics/31_ventas_diarias_test.csv",
+      "sha256": "8e9c06ecb1bf95b082db429c8801eba80e779e2a76e321ca90e3f77a89fdaed0",
+      "bytes": 3318
+    },
+    {
+      "ruta": "reports/metrics/32_resumen_modelo_final.csv",
+      "sha256": "9e0f4bbe6982dd4678486642eab9fc6fb763ac38b2493d8e611972b25e2190eb",
+      "bytes": 452
+    },
+    {
+      "ruta": "reports/metrics/33_pruebas_api.xml",
+      "sha256": "bfd72ac28dbd88966000b65ea394cf6efec2c149f6718118d0af80eb5894a241",
+      "bytes": 1436
+    },
+    {
+      "ruta": "reports/metrics/34_pruebas_api_docker.xml",
+      "sha256": "a20e12ebc794a24bf5744f6159c00b8b92ca5085dfda34d81519f3238995827e",
+      "bytes": 1436
+    },
+    {
+      "ruta": "reports/metrics/35_solicitudes_kubernetes.csv",
+      "sha256": "87e90df5feee897d4f2ba569d5bb3db63d55237fb03a1186cd58655b6f43ece8",
+      "bytes": 12019
+    },
+    {
+      "ruta": "reports/metrics/36_balanceo_carga_pods.csv",
+      "sha256": "229300ea83201f99331f93ceb2ca431183a1526ec689f41dc30db23f27ace589",
+      "bytes": 433
+    },
+    {
+      "ruta": "reports/metrics/37_pruebas_api_kubernetes.xml",
+      "sha256": "5f6afc089f859921822fba45b2149594214124641185825e2f8823376bcc3ad6",
+      "bytes": 1436
+    },
+    {
+      "ruta": "reports/metrics/38_prueba_autorreparacion.csv",
+      "sha256": "5d017eca56ad6ead4a00d2abe46be46b8ac229fc593cde628151722375071f8b",
+      "bytes": 3159
+    },
+    {
+      "ruta": "reports/metrics/39_prueba_escalamiento.csv",
+      "sha256": "c54ca7d4f08d5b8e6a7b77187d5326bc8351a70008ad4f5cb1650d73d8b4f223",
+      "bytes": 3180
+    },
+    {
+      "ruta": "reports/metrics/40_resumen_escalamiento.csv",
+      "sha256": "03e34670457bd4b2d72901eb51f417475130960f64212209b162e46a739e6013",
+      "bytes": 239
+    },
+    {
+      "ruta": "reports/metrics/41_perfil_numerico_referencia.csv",
+      "sha256": "6b76c43a1fa88895066f91ea272ae55bbb6cd0df0445b5a82221f411ff7d7378",
+      "bytes": 4699
+    },
+    {
+      "ruta": "reports/metrics/42_perfil_categorico_referencia.csv",
+      "sha256": "3521931bab727a03d2ac71b687280ea8bf3adc42a55f73a07d181856e7ee60e8",
+      "bytes": 1483
+    },
+    {
+      "ruta": "reports/metrics/43_distribuciones_referencia.csv",
+      "sha256": "a4b772012ffc75cdfbfddf2593476c3d36e83ffad95448d3e1d2c17cb0abcbb6",
+      "bytes": 2601
+    },
+    {
+      "ruta": "reports/metrics/44_calidad_referencia.csv",
+      "sha256": "27ffc1999ec37cdc028731c003637a50beb247a7d27c76f53e70e5ee573cf4b2",
+      "bytes": 2115
+    },
+    {
+      "ruta": "reports/metrics/45_validacion_funciones_psi.csv",
+      "sha256": "944f7e7ae2650c712128f65f4dfd09a06e280daf90fcc6448170627a623e5c00",
+      "bytes": 197
+    },
+    {
+      "ruta": "reports/metrics/46_data_drift_real.csv",
+      "sha256": "314a1851268a05ab308b3065eb5c76140d936b22f5183f2a85c3004bfe78a33c",
+      "bytes": 6110
+    },
+    {
+      "ruta": "reports/metrics/47_resumen_data_drift_real.csv",
+      "sha256": "49fec187096f4a0e4bdffac48370d1ce9988b89a3ad14ecb4bde2f061425299b",
+      "bytes": 153
+    },
+    {
+      "ruta": "reports/metrics/48_grupos_comerciales_drift.csv",
+      "sha256": "2e1a80509b74299ce93c44210cd516f14635ee21dc0c71674915047c8e40be7d",
+      "bytes": 187
+    },
+    {
+      "ruta": "reports/metrics/49_referencia_estacional.csv",
+      "sha256": "c48479747d2389f3a6213e1353cba56bbfdb7a7d5628a16736f02e32429e1543",
+      "bytes": 177
+    },
+    {
+      "ruta": "reports/metrics/50_data_drift_estacional.csv",
+      "sha256": "17eab24064c5082a063d3060ef8f7df0d00962a7ae4355a6d8a6df3b992fd5be",
+      "bytes": 5976
+    },
+    {
+      "ruta": "reports/metrics/51_comparacion_drift_estacional.csv",
+      "sha256": "dfc0baec8a5c8e1882cbf39df8f8dc9d44bd2e67a12961628dbc94c421b29a57",
+      "bytes": 4274
+    },
+    {
+      "ruta": "reports/metrics/52_alertas_comerciales_drift.csv",
+      "sha256": "1d639612ee7598a25a28b47609abc69c1c755158031b8ca0b05698bb36e58876",
+      "bytes": 1381
+    },
+    {
+      "ruta": "reports/metrics/53_resumen_simulacion_promocional.csv",
+      "sha256": "ca5328b5f651b0645422508e94204780afaf6f49f71f075fa8a0f6e4da019a8e",
+      "bytes": 255
+    },
+    {
+      "ruta": "reports/metrics/54_data_drift_simulado.csv",
+      "sha256": "62f095f0c55a44c9ad452da3e0d289404eab5f420cdeafd037d287c9c0a2da18",
+      "bytes": 10516
+    },
+    {
+      "ruta": "reports/metrics/55_resultados_simulacion_promociones.csv",
+      "sha256": "50830743ea1fcf89d07e552b826589aa1af53f11cd77865998fabdbc5fc8b515",
+      "bytes": 328
+    },
+    {
+      "ruta": "reports/metrics/56_comparacion_desempeno_predictivo.csv",
+      "sha256": "8d027ba8e8a7c7da47383ef4ffca72fc8059b622840224ca0d4b3cd329f41a78",
+      "bytes": 382
+    },
+    {
+      "ruta": "reports/metrics/57_resumen_concept_drift_real.csv",
+      "sha256": "bc3f7e0ad0d2c8a564f96283d600ddba92cffa59e47d0d1e1a0e6c8dd609c4a4",
+      "bytes": 187
+    },
+    {
+      "ruta": "reports/metrics/58_monitoreo_predictivo_diario.csv",
+      "sha256": "44b585e23504e9c0847ca9077cd0f4c768c13dd9a7cc28ccbb12d76a3e2f7aaf",
+      "bytes": 16794
+    },
+    {
+      "ruta": "reports/metrics/59_concept_drift_simulado.csv",
+      "sha256": "f73637e40f1bd621385a8a6894c309f37c04c2863206ef08fddf8f636aee00aa",
+      "bytes": 717
+    },
+    {
+      "ruta": "reports/metrics/60_alertas_por_sucursal.csv",
+      "sha256": "6cdf7457ad48ffcaea37f224ff0998bbe8fefa4259ed3f4e75931b2f468e43c7",
+      "bytes": 2861
+    },
+    {
+      "ruta": "reports/metrics/61_alertas_por_familia.csv",
+      "sha256": "5fe23d26d75a992689122fb7bf8593a0bf06b8def8a93c60de9c9184d50a9996",
+      "bytes": 1823
+    },
+    {
+      "ruta": "reports/metrics/62_alertas_series_comerciales.csv",
+      "sha256": "82c1e01abd22f9d76eabb5eb3ca3fed1a3d066fe9e8de3e9c81c7b42c142494b",
+      "bytes": 16149
+    },
+    {
+      "ruta": "reports/metrics/63_series_prioritarias.csv",
+      "sha256": "03ee189c61c5e6637da70d0d0bbb4be24d93f3b797eb612eac5fbb7f663303c5",
+      "bytes": 1314
+    },
+    {
+      "ruta": "reports/metrics/64_alertas_temporales.csv",
+      "sha256": "df918928526ec65aec915d31f92a9a41811135d6337006efdb1e729a48ed2000",
+      "bytes": 783
+    },
+    {
+      "ruta": "reports/metrics/65_resumen_alertas_temporales.csv",
+      "sha256": "ad096a2a84c2c1f9ef1b519ca985193ed4625bd3a3446e07bce818feca528154",
+      "bytes": 53
+    },
+    {
+      "ruta": "reports/metrics/66_motor_integrado_alertas.csv",
+      "sha256": "87771be86dba57f09cbea001787824b6a8a22fb0b70bf65abf59d4a1c70c9025",
+      "bytes": 2771
+    },
+    {
+      "ruta": "reports/metrics/67_resumen_motor_alertas.csv",
+      "sha256": "eaa6d009b555ab5d0fae85aabd5c88b395e35f1d4c77cc33a74a44a2b4d5db10",
+      "bytes": 124
+    },
+    {
+      "ruta": "reports/metrics/68_persistencia_temporal.csv",
+      "sha256": "be4f92e6c7a978d8fed228f6026e1ba46741496fa229f5751f753774976cc7a9",
+      "bytes": 7686
+    },
+    {
+      "ruta": "reports/metrics/69_decision_reentrenamiento.csv",
+      "sha256": "da9960baf21ffa471338e63749728c9ff8b0b3c5529c0b6e94b0a964528a861e",
+      "bytes": 337
+    },
+    {
+      "ruta": "reports/metrics/70_validacion_politica.csv",
+      "sha256": "1661537a208346b2ebb2a5c9bad479f7f3ea49f4cee31a9c6cf2256b222d256e",
+      "bytes": 481
+    },
+    {
+      "ruta": "reports/metrics/71_runs_simulados_mlflow.csv",
+      "sha256": "980fe500d5ea32d95cf4cfb622028faa86b670e74117d0e8cc6bed028987c414",
+      "bytes": 353
+    },
+    {
+      "ruta": "reports/metrics/72_validacion_runs_monitoreo.csv",
+      "sha256": "7292c31c8c90883fc071511a7495ba78d3db80de89d9e7cf5c8af061a5f4b046",
+      "bytes": 517
+    },
+    {
+      "ruta": "reports/metrics/73_pruebas_monitoreo.xml",
+      "sha256": "f85dbf53c356dc68db6247cba3afdd98b98511cf06bb0176bb3f3a9cc8ac338d",
+      "bytes": 4309
+    },
+    {
+      "ruta": "reports/metrics/74_importancia_predictores.csv",
+      "sha256": "6d1684426badd768700ccb57b9a849ad559ab33aa9a0a65369f374da1e74363e",
+      "bytes": 3164
+    },
+    {
+      "ruta": "reports/metrics/75_pruebas_integrales.xml",
+      "sha256": "b4169f9787a44cb9e5fe10bf4d09b3b9be9ba95081cf6158f79dcbb2009f088d",
+      "bytes": 5513
+    },
+    {
+      "ruta": "reports/figures/01_evolucion_mensual_ventas.png",
+      "sha256": "45fd67354fd76f5da1650d89b7a64f1bb0e888e4c5645ba6cdd40437fef02e62",
+      "bytes": 265133
+    },
+    {
+      "ruta": "reports/figures/02_evolucion_anual_ventas.png",
+      "sha256": "6676b53b9ced3f964b6f87ed9df84bc5d9e76b48dfbeff0dacf8755204757df8",
+      "bytes": 112923
+    },
+    {
+      "ruta": "reports/figures/03_estacionalidad_mensual.png",
+      "sha256": "c17f82c3ea47bf3b4d148e8a44f389befb35e0ffbdae8be132f71151004820e7",
+      "bytes": 139489
+    },
+    {
+      "ruta": "reports/figures/04_patron_semanal_ventas.png",
+      "sha256": "8a11fcce38e52442a5884d4d3a56338aae9b57e2efd9cab2b8c57147e99706f7",
+      "bytes": 131220
+    },
+    {
+      "ruta": "reports/figures/05_top_sucursales.png",
+      "sha256": "6b7b043d4daf6af7dc1104febd436645afaa4dd1109cfec2c6cedaaeea6880e5",
+      "bytes": 160517
+    },
+    {
+      "ruta": "reports/figures/06_top_familias.png",
+      "sha256": "a8a11308c806808570b46493152e0c0ea344a58b2852cf4ada44c2fff55ef4bd",
+      "bytes": 224967
+    },
+    {
+      "ruta": "reports/figures/07_pareto_familias.png",
+      "sha256": "6579e27e6ba61b11e5493969cf1cd8469e03a78d15e758ace628511b5a5cc190",
+      "bytes": 398852
+    },
+    {
+      "ruta": "reports/figures/08_comportamiento_promocional.png",
+      "sha256": "914b1c279d8781674320fe473ea5b9b22db4d387eb216d7e451bd829c1820094",
+      "bytes": 100568
+    },
+    {
+      "ruta": "reports/figures/09_distribucion_log_ventas.png",
+      "sha256": "37fe817b13d1992ea2771871d8a13988de508bfeb6e4f9fcea9e7d858a465c66",
+      "bytes": 107594
+    },
+    {
+      "ruta": "reports/figures/10_boxplot_familias.png",
+      "sha256": "4b19393d149401b7395560c3ed873e247627d08fe044e41f8eaab495003afae8",
+      "bytes": 164734
+    },
+    {
+      "ruta": "reports/figures/11_comparacion_random_forest.png",
+      "sha256": "e3f35f9457a5750373dad5707be15570b3ded9a81e90e722a0bb537fbca261ec",
+      "bytes": 110094
+    },
+    {
+      "ruta": "reports/figures/12_comparacion_general_wape.png",
+      "sha256": "76235a50e2e690ce6684606da23fa720f402046df836c09b851af37c4a5aff02",
+      "bytes": 197532
+    },
+    {
+      "ruta": "reports/figures/13_evaluacion_tecnica_finalistas.png",
+      "sha256": "95d095f2c092f5bd8c0cc03babd65d0ef5bbbe20914a2171a2b0649e6c04c3b8",
+      "bytes": 158987
+    },
+    {
+      "ruta": "reports/figures/14_ventas_reales_vs_predichas.png",
+      "sha256": "6848710ec2289b96b924f2d6afa9e566bdd9ddae0ff1f039fe91e868756d507a",
+      "bytes": 674635
+    },
+    {
+      "ruta": "reports/figures/15_wape_por_familia.png",
+      "sha256": "4941b9ff8793c48e275063a8f5c233629a85fc8a87bc804bbb1543378ce76fdb",
+      "bytes": 131451
+    },
+    {
+      "ruta": "reports/figures/16_balanceo_carga_kubernetes.png",
+      "sha256": "a34a05ef42c6e76145d4df00a5a2cbd60289c62134e0f6791cce7ea588ef51fa",
+      "bytes": 104997
+    },
+    {
+      "ruta": "reports/figures/17_latencia_pods_kubernetes.png",
+      "sha256": "a44a9ea707a83237938bc513afa2cd61fa42d0e1b0b538d63d4d5f76a9f10ad6",
+      "bytes": 102296
+    },
+    {
+      "ruta": "reports/figures/18_escalamiento_kubernetes.png",
+      "sha256": "f498f9b7683c6db16aa97e98f8b9e3b7053a6413d452a426898bf9b39ff897c4",
+      "bytes": 105018
+    },
+    {
+      "ruta": "reports/figures/19_tiempos_escalamiento.png",
+      "sha256": "9fc3b080494ad7ae82feab310e767fcfb9bd11fee6880d2d777942058d082a21",
+      "bytes": 71518
+    },
+    {
+      "ruta": "reports/figures/20_data_drift_real_psi.png",
+      "sha256": "654fa48c77531494a073841830936443f5cbfdc78895a457868cc3df157b6740",
+      "bytes": 522647
+    },
+    {
+      "ruta": "reports/figures/21_clasificacion_data_drift.png",
+      "sha256": "43cae2d81c7c9bba21add3b05a20b8581f15a5c297341f8c521c6471e58d8254",
+      "bytes": 94205
+    },
+    {
+      "ruta": "reports/figures/22_comparacion_drift_estacional.png",
+      "sha256": "f1efc9ff80af4a3d56504d049f530d36599301d28eb285b367a7455fab19f5f5",
+      "bytes": 198957
+    },
+    {
+      "ruta": "reports/figures/23_simulacion_data_drift_promociones.png",
+      "sha256": "1e8aadb005100c6c8bf5e4fc7a0fba7ef26f5f6fc5c5855087da0c2268208cb0",
+      "bytes": 131016
+    },
+    {
+      "ruta": "reports/figures/24_evolucion_wape_monitoreo.png",
+      "sha256": "ef0201a6131bcfe321ea4378b6c6c93d5a0f86882579d0edd1982e576a1db864",
+      "bytes": 429674
+    },
+    {
+      "ruta": "reports/figures/25_ventas_reales_predichas_monitoreo.png",
+      "sha256": "7f1a2e77209db2001c0ac0cad40ce581840cb12de49194e2efbd26d529cc183c",
+      "bytes": 465683
+    },
+    {
+      "ruta": "reports/figures/26_simulacion_concept_drift.png",
+      "sha256": "d27536032ea616a1f92332b945e25bde95904d7d2e55c67b92410b8dff404f33",
+      "bytes": 117517
+    },
+    {
+      "ruta": "reports/figures/27_mapa_calor_degradacion_predictiva.png",
+      "sha256": "51e7e509b9fc584199e11bb6a49cd9b14842b6774a9b4163f06ea586a4e1e3df",
+      "bytes": 360889
+    },
+    {
+      "ruta": "reports/figures/28_cumplimiento_ventas_familia.png",
+      "sha256": "203eece9f25dfd52a784e981e885f3c6f5657eebb9f2c9c801bae8b0327b7915",
+      "bytes": 147408
+    },
+    {
+      "ruta": "reports/figures/29_motor_integrado_alertas.png",
+      "sha256": "474a162cde3cb47d3bb77d42a4901a07cf418cc74ad6707710534261cbeb1df1",
+      "bytes": 114090
+    },
+    {
+      "ruta": "notebooks/01_exploracion_ventas.ipynb",
+      "sha256": "6889006258e02dffe9d10f0d22ad1367340c5b69dbbfc9c396c7db07b3955cf0",
+      "bytes": 65158
+    },
+    {
+      "ruta": "notebooks/02_preparacion_features.ipynb",
+      "sha256": "ab37bebbed22aa6f71c90a11adf63d1da5daf3994c7cee258fabc4d29fdfe7be",
+      "bytes": 85872
+    },
+    {
+      "ruta": "notebooks/03_entrenamiento_mlflow.ipynb",
+      "sha256": "9b77b5c44377a79d692d3b5bed7ee862f7c773c88591768fce259d8a440418b5",
+      "bytes": 632165
+    },
+    {
+      "ruta": "notebooks/04_monitoreo_drift.ipynb",
+      "sha256": "0f72f7cceaea2e480b3918c1ffd12169256bc9ee87dbde21ff285cf73f32dba0",
+      "bytes": 1325348
+    },
+    {
+      "ruta": "README.md",
+      "sha256": "21bce05b358051da8a99fbadcf59be557f7abbf41cc145321dc543baf84f0fc0",
+      "bytes": 11745
+    },
+    {
+      "ruta": "config.json",
+      "sha256": "130e97dada860cebf084104be4edf93a2e39a0ac6d8aaa8f701e2068f189dea9",
+      "bytes": 927
+    },
+    {
+      "ruta": "feature_schema.json",
+      "sha256": "55bc9c5d214b54b42ce3acea551f92e4ae41b240b8be8a7d5cb079364bc1dee1",
+      "bytes": 5766
+    },
+    {
+      "ruta": "model_manifest.json",
+      "sha256": "68148e57834ee0d591f6a8ec033f0d7cf4820f0908b9b059bc0e233d30d50fca",
+      "bytes": 5719
+    },
+    {
+      "ruta": "requirements.txt",
+      "sha256": "e921602f132d5f5cd2fd56f9e55bbfd70a3bc7a01f54d3b93d53cf3ab726e085",
+      "bytes": 592
+    },
+    {
+      "ruta": "requirements-api.txt",
+      "sha256": "f2e50e918f4bf15a68c69a05cac1b8fa1dc7bfb64906bcf568325fc2dbcd7b04",
+      "bytes": 309
+    },
+    {
+      "ruta": "Dockerfile",
+      "sha256": "0e83281386d718c274993a75ebaae381655a182dbc67e015d6b2d2ccdf473d57",
+      "bytes": 1322
+    },
+    {
+      "ruta": ".dockerignore",
+      "sha256": "1b11c97f517234b2b75f76559adca7b02adf004c3782d1ac0230a81a2da5a3de",
+      "bytes": 587
+    },
+    {
+      "ruta": "monitoring/monitoring_policy.json",
+      "sha256": "1fd720647ef5882c4dba20b81bf6bf5b19ca0b7a497416cf423f6b3e74708721",
+      "bytes": 815
+    },
+    {
+      "ruta": "monitoring/monitoring_functions.py",
+      "sha256": "b2d3594b3676fead642535893fc7eb5e63967378fd56026f1d244f8652f1f226",
+      "bytes": 16734
+    },
+    {
+      "ruta": "src/api.py",
+      "sha256": "da547e85c03e309a3034cf5c4de4cf13c8077bf42637e4f253a0d38d189c0f90",
+      "bytes": 4275
+    },
+    {
+      "ruta": "k8s/deployment.yaml",
+      "sha256": "c71fdcdce109a9a1dacb17644b6d6b6d73e07bbd837e875a201704f15aec41d2",
+      "bytes": 2000
+    },
+    {
+      "ruta": "k8s/service.yaml",
+      "sha256": "bd7fed04c75cb507ff6c8a70b20e0f43b55d9d9e0fd9304fcbcf6455733fa3bf",
+      "bytes": 410
+    },
+    {
+      "ruta": "reports/monitoring/20261207T003010360971Z/summary.json",
+      "sha256": "f80ec99baae1f6faa15b7c239cbb41add1a1e6e6cf7b01cd39e1f4f78a8335a1",
+      "bytes": 935
+    },
+    {
+      "ruta": "reports/informe_final/resultados/inventario_capturas.json",
+      "sha256": "c7bd2606bca3dca28f270aebee6bda9f5b53182f5f79000809ba41f82ce77ff1",
+      "bytes": 17034
+    }
+  ],
+  "alcance_inspeccion": "Los 75 archivos numerados fueron abiertos para inspecci?n de estructura y contenido; todas las 29 figuras fueron examinadas en hojas de contacto. Esto no equivale a auditor?a exhaustiva de cada fila o afirmaci?n."
+}

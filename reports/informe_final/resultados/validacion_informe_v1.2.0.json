@@ -1,0 +1,67 @@
+{
+  "exitosas": {
+    "docx_zip_integro": true,
+    "abre_con_python_docx": true,
+    "imagenes_incrustadas": 29,
+    "capitulos": 17,
+    "tablas": 20,
+    "figuras": 29,
+    "diagramas": 9,
+    "capturas_streamlit": 9,
+    "pruebas_xml": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "54",
+      "time": "6.082",
+      "timestamp": "2026-12-06T20:43:57.411684-04:00"
+    },
+    "monitoreo_alertas": 19,
+    "modelo_version": "2",
+    "capturas_complementarias": 2,
+    "referencias": 13
+  },
+  "pendientes": [
+    "Actualizar y comprobar indices en Word",
+    "Renderizar y revisar visualmente todas las paginas",
+    "Revision humana de citas, formato y totalidad del contenido",
+    "Reproduccion en entorno limpio",
+    "Completar cobertura requerida y validar 8000 palabras de prosa sustantiva"
+  ],
+  "no_aplicables": [
+    "Reentrenamiento",
+    "Reinicio de servicios",
+    "Commit y push"
+  ],
+  "limitaciones": [
+    "La auditoria de texto no demuestra ausencia total de contradicciones",
+    "El numero de palabras de parrafos incluye titulos y pies; es inferior a 8000",
+    "Las pruebas son historicas y la infraestructura es local"
+  ],
+  "auditoria_estructural": {
+    "integridad_zip": true,
+    "reproduccion_xml_identico": true,
+    "palabras_totales_incluye_tablas": 8016,
+    "palabras_en_parrafos_sin_tablas": 7168,
+    "capitulos": 17,
+    "tablas": 20,
+    "cabeceras_repetibles": 20,
+    "figuras": 29,
+    "imagenes_duplicadas": 0,
+    "seq_figuras": 29,
+    "seq_tablas": 20,
+    "referencias": 13,
+    "diagramas": 9,
+    "capturas_streamlit": 9,
+    "capturas_complementarias": 2,
+    "no_seccion_duplicada": true,
+    "no_contradiccion_capturas": true,
+    "versiones_documentales": true,
+    "alertas_19": true,
+    "pruebas_54_y_6082": true,
+    "modelo_champion_v2": true,
+    "autores_y_codificacion": true,
+    "sha256": "579535c0236d7bf0af5e42b8b2ba525fdeaede73ee4ccba334f246a378e87eed"
+  }
+}

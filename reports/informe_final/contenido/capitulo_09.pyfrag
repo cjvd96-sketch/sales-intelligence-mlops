@@ -1,0 +1,3 @@
+table('Configuración Docker y Kubernetes',['Elemento','Configuración'],[['Imagen base','python:3.11.18-slim'],['Usuario','UID 10001, sin privilegios'],['Deployment','sales-intelligence-api; 3 réplicas'],['Service','NodePort 30080 → puerto 8000'],['Sondas','startup, readiness y liveness en /health'],['Recursos','250m CPU y 256 MiB solicitados; 1000m y 512 MiB límite']],'Dockerfile, k8s/deployment.yaml y k8s/service.yaml')
+
+insertar_diagrama('05_kubernetes','Arquitectura Kubernetes','Representación conceptual basada en el proyecto; las relaciones no constituyen por sí mismas una medición empírica.')
