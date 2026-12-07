@@ -1,0 +1,8 @@
+﻿Run_ID,Nombre,Estado,Metricas,Parametros
+beb93d976ac045bda6587e342f7288ea,01_monitoreo_real,FINISHED,20,15
+48b1d12a96034f92bd05d0dc426b19e5,data_drift_control,FINISHED,3,5
+ad797b6569a34468b79f2d410ce7835e,data_drift_moderado,FINISHED,3,5
+3965873263884ef7a88ad3fd862f3b8a,data_drift_severo,FINISHED,3,5
+1373f35366534703ab6d21d4952db088,concept_drift_control,FINISHED,6,5
+4a27ae1a57a5422999aa549ce7f6ffa6,concept_drift_moderado,FINISHED,6,5
+693fb9330c2f4668807121ac54ef0ca9,concept_drift_severo,FINISHED,6,5

@@ -1,0 +1,23 @@
+﻿Dataset,Variable,Tipo de dato,Registros,Valores únicos,Valores nulos,% Nulos
+Ventas,id,int64,3000888,3000888,0,0.0
+Ventas,date,datetime64[ns],3000888,1684,0,0.0
+Ventas,store_nbr,int64,3000888,54,0,0.0
+Ventas,family,object,3000888,33,0,0.0
+Ventas,sales,float64,3000888,379610,0,0.0
+Ventas,onpromotion,int64,3000888,362,0,0.0
+Sucursales,store_nbr,int64,54,54,0,0.0
+Sucursales,city,object,54,22,0,0.0
+Sucursales,state,object,54,16,0,0.0
+Sucursales,type,object,54,5,0,0.0
+Sucursales,cluster,int64,54,17,0,0.0
+Feriados,date,datetime64[ns],350,312,0,0.0
+Feriados,type,object,350,6,0,0.0
+Feriados,locale,object,350,3,0,0.0
+Feriados,locale_name,object,350,24,0,0.0
+Feriados,description,object,350,103,0,0.0
+Feriados,transferred,bool,350,2,0,0.0
+Transacciones,date,datetime64[ns],83488,1682,0,0.0
+Transacciones,store_nbr,int64,83488,54,0,0.0
+Transacciones,transactions,int64,83488,4993,0,0.0
+Petróleo,date,datetime64[ns],1218,1218,0,0.0
+Petróleo,dcoilwtico,float64,1218,998,43,3.5304

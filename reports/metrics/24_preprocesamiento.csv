@@ -1,0 +1,3 @@
+﻿Dataset,Registros,Predictores originales,Predictores transformados,Valores nulos
+Entrenamiento,85740,42,65,0
+Validacion,7200,42,65,0

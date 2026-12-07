@@ -1,0 +1,18 @@
+{
+    "deployment": "sales-intelligence-api",
+    "expected_replicas": 3,
+    "initial_pods": [
+        "sales-intelligence-api-8fb77b844-4md7c",
+        "sales-intelligence-api-8fb77b844-7qkpj",
+        "sales-intelligence-api-8fb77b844-jgbcn"
+    ],
+    "deleted_pod": "sales-intelligence-api-8fb77b844-4md7c",
+    "replacement_pod": "sales-intelligence-api-8fb77b844-rr824",
+    "recovered": true,
+    "recovery_seconds": 41.55280560000028,
+    "total_requests": 32,
+    "successful_requests": 32,
+    "failed_requests": 0,
+    "success_rate_pct": 100.0,
+    "model_version": "2"
+}

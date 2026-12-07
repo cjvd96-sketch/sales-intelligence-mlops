@@ -1,0 +1,16 @@
+﻿Indicador,Resultado
+Modelo seleccionado,Random Forest A
+Version registrada,2
+Alias,champion
+Registros de entrenamiento,85740
+Registros de validacion,7200
+Registros de prueba,3660
+Variables predictoras,42
+WAPE baseline validacion (%),18.2354
+WAPE modelo validacion (%),12.4356
+WAPE baseline prueba (%),17.7286
+WAPE modelo prueba (%),10.4767
+MAE prueba,482.3081
+RMSE prueba,923.4379
+R2 prueba,0.9412
+Mejora baseline prueba (%),40.9053

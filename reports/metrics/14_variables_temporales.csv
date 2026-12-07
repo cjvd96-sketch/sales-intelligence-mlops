@@ -1,0 +1,13 @@
+﻿Variable,Minimo,Maximo,Valores unicos,Valores nulos
+year,2013,2017,5,0
+month,1,12,12,0
+quarter,1,4,4,0
+day_of_month,1,31,31,0
+day_of_week,0,6,7,0
+week_of_year,1,53,53,0
+day_of_year,1,366,366,0
+is_weekend,0,1,2,0
+is_month_start,0,1,2,0
+is_month_end,0,1,2,0
+days_in_month,28,31,4,0
+time_index,0,1687,1688,0

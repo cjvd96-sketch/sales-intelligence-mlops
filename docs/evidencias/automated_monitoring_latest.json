@@ -1,5 +1,5 @@
 {
-    "execution_id": "20261206T220553772977Z",
+    "execution_id": "20261207T003010360971Z",
     "monitoring_start": "2017-07-01",
     "monitoring_end": "2017-08-15",
     "model_name": "sales_forecast_model",
@@ -9,18 +9,18 @@
     "monitoring_records": 2760,
     "total_features": 42,
     "wape_reference": 10.476658872360591,
-    "wape_monitoring": 8.02150686974593,
-    "wape_degradation_pct": -23.434494074172985,
+    "wape_monitoring": 8.021506869745934,
+    "wape_degradation_pct": -23.434494074172953,
     "predictive_status": "NORMAL",
-    "critical_commercial_drift": 9,
-    "total_alerts": 20,
-    "critical_alerts": 12,
+    "critical_commercial_drift": 8,
+    "total_alerts": 19,
+    "critical_alerts": 11,
     "warning_alerts": 8,
     "quality_issues": 0,
     "max_consecutive_critical_days": 2,
     "Decision": "INTENSIFICAR MONITOREO",
     "Reentrenar": false,
     "Motivo": "Existen desviaciones que requieren investigacion",
-    "mlflow_run_id": "f2801cbca9474d9cb5ead03c5d574199",
-    "execution_seconds": 38.161127
+    "mlflow_run_id": "a2506930ad9643c49007c9998596c3ad",
+    "execution_seconds": 38.651733
 }

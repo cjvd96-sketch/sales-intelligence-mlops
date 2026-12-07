@@ -1,0 +1,40 @@
+﻿docker : INFO:     Started server process [1]
+En línea: 1 Carácter: 1
++ docker logs sales-intelligence-api 2>&1 | Out-File docs/evidencias/do ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO:     Started server process [1]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO:     Waiting for application startup.
+INFO:src.api:Iniciando servicio de inferencia.
+INFO:src.model_loader:Cargando modelo models:/sales_forecast_model/2
+INFO:     127.0.0.1:39924 - "GET /health HTTP/1.1" 200 OK
+INFO:src.model_loader:Modelo cargado correctamente. Version: 2
+INFO:src.api:Servicio disponible. Modelo: sales_forecast_model. Version: 2
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:47066 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:52462 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:60812 - "GET /model-info HTTP/1.1" 200 OK
+INFO:     172.17.0.1:55078 - "GET /docs HTTP/1.1" 200 OK
+INFO:     172.17.0.1:55078 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55758 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56810 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56826 - "GET /model-info HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56832 - "GET /schema HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56836 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56850 - "POST /predict/batch HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56864 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56866 - "POST /predict/batch HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56874 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:56880 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:56888 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:56900 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:56902 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:56906 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:56914 - "POST /predict/batch HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:56928 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:56934 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48536 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33262 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37850 - "GET /health HTTP/1.1" 200 OK

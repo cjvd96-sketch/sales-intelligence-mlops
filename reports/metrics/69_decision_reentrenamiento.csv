@@ -1,0 +1,2 @@
+﻿Fecha,Modelo,Version,WAPE_Referencia,WAPE_Monitoreo,Estado_Global,Max_Dias_Criticos,Drift_Comercial_Critico,Problemas_Calidad,Total_Alertas,Decision,Reentrenar,Motivo
+2017-08-15,sales_forecast_model,2,10.476658872360591,8.021506869745933,NORMAL,2,8,0,19,INTENSIFICAR MONITOREO,False,Existen desviaciones que requieren investigacion

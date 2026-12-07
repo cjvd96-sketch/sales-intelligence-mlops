@@ -1,0 +1,13 @@
+﻿{
+    "model_name":  "sales_forecast_model",
+    "version":  "2",
+    "alias":  "champion",
+    "run_id":  "00016d1f1da7435a89744852b998a031",
+    "alias_uri":  "models:/sales_forecast_model@champion",
+    "version_uri":  "models:/sales_forecast_model/2",
+    "total_features":  42,
+    "schema_version":  "1.0",
+    "forecast_horizon_days":  1,
+    "status":  "READY",
+    "pod_name":  "b50886a8b665"
+}

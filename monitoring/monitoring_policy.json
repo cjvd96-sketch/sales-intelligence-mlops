@@ -12,7 +12,7 @@
     },
     "performance": {
         "metric": "WAPE",
-        "reference_wape": 10.47665887236059,
+        "reference_wape": 10.476658872360591,
         "warning_relative_pct": 10.0,
         "critical_relative_pct": 25.0,
         "rolling_window_days": 7,

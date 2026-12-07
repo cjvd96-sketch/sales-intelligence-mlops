@@ -1,0 +1,20 @@
+﻿Alerta_ID,Fecha,Origen,Entidad,Indicador,Valor,Estado,Recomendacion,Version_Modelo,Prioridad
+ALT-0001,2017-08-15,Data Drift,onpromotion,PSI Estacional,2.294380580786623,CRITICO,Investigar cambios en el comportamiento comercial,2,1
+ALT-0002,2017-08-15,Data Drift,lag_28,PSI Estacional,0.42154517132414865,CRITICO,Investigar cambios en el comportamiento comercial,2,1
+ALT-0003,2017-08-15,Data Drift,rolling_mean_14,PSI Estacional,0.3505226553216763,CRITICO,Investigar cambios en el comportamiento comercial,2,1
+ALT-0004,2017-08-15,Data Drift,rolling_mean_7,PSI Estacional,0.3348963153911545,CRITICO,Investigar cambios en el comportamiento comercial,2,1
+ALT-0005,2017-08-15,Data Drift,lag_14,PSI Estacional,0.32997840448001453,CRITICO,Investigar cambios en el comportamiento comercial,2,1
+ALT-0006,2017-08-15,Data Drift,lag_7,PSI Estacional,0.3291745975968479,CRITICO,Investigar cambios en el comportamiento comercial,2,1
+ALT-0007,2017-08-15,Data Drift,lag_1,PSI Estacional,0.3284996206674251,CRITICO,Investigar cambios en el comportamiento comercial,2,1
+ALT-0008,2017-08-15,Data Drift,rolling_mean_28,PSI Estacional,0.32132849291579624,CRITICO,Investigar cambios en el comportamiento comercial,2,1
+ALT-0009,2017-08-15,Serie comercial,49 | CLEANING,Degradacion WAPE %,39.91327480309215,CRITICO,Evaluar comportamiento predictivo del segmento,2,1
+ALT-0010,2017-08-14,Monitoreo temporal,Modelo Champion,WAPE movil 7 dias,13.715014414639109,CRITICO,Investigar desviaciones del periodo,2,1
+ALT-0011,2017-08-13,Monitoreo temporal,Modelo Champion,WAPE movil 7 dias,13.774399583373164,CRITICO,Investigar desviaciones del periodo,2,1
+ALT-0012,2017-08-15,Data Drift,rolling_std_28,PSI Estacional,0.1915705171639488,ADVERTENCIA,Incrementar frecuencia de monitoreo,2,2
+ALT-0013,2017-08-15,Data Drift,rolling_std_7,PSI Estacional,0.1833117165508627,ADVERTENCIA,Incrementar frecuencia de monitoreo,2,2
+ALT-0014,2017-08-15,Data Drift,cv_28,PSI Estacional,0.16631072427647306,ADVERTENCIA,Incrementar frecuencia de monitoreo,2,2
+ALT-0015,2017-08-15,Monitoreo temporal,Modelo Champion,WAPE movil 7 dias,12.897523943423437,ADVERTENCIA,Investigar desviaciones del periodo,2,2
+ALT-0016,2017-08-15,Serie comercial,44 | CLEANING,Degradacion WAPE %,19.385538672086945,ADVERTENCIA,Evaluar comportamiento predictivo del segmento,2,2
+ALT-0017,2017-08-15,Serie comercial,50 | CLEANING,Degradacion WAPE %,14.647196212843605,ADVERTENCIA,Evaluar comportamiento predictivo del segmento,2,2
+ALT-0018,2017-08-15,Serie comercial,3 | CLEANING,Degradacion WAPE %,11.733163094698673,ADVERTENCIA,Evaluar comportamiento predictivo del segmento,2,2
+ALT-0019,2017-08-12,Monitoreo temporal,Modelo Champion,WAPE movil 7 dias,12.23202108023843,ADVERTENCIA,Investigar desviaciones del periodo,2,2

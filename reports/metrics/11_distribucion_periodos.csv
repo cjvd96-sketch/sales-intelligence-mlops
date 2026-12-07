@@ -1,0 +1,5 @@
+﻿Periodo,Fecha inicial,Fecha final,Registros,Dias disponibles,Participacion %
+Entrenamiento,01/01/2013,31/12/2016,87420,1457,86.52
+Validación,01/01/2017,30/04/2017,7200,120,7.13
+Prueba final,01/05/2017,30/06/2017,3660,61,3.62
+Monitoreo,01/07/2017,15/08/2017,2760,46,2.73

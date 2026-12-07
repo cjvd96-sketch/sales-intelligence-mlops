@@ -1,0 +1,3 @@
+﻿Modelo,Version,Configuracion,Alias,Run ID,WAPE Valid,Estado
+sales_forecast_model,2,Random Forest A,champion,00016d1f1da7435a89744852b998a031,12.435624344958388,READY
+sales_forecast_model,1,Random Forest B,challenger,0e89ededc36448f6abebbee14fc036c3,12.430314293669946,READY

@@ -558,6 +558,7 @@ def clasificar_variable_comercial(variable):
     ]
 
     temporales = [
+        "time_index",
         "year",
         "month",
         "quarter",

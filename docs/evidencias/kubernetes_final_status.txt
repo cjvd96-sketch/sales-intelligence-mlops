@@ -1,0 +1,10 @@
+﻿NAME                                     READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS      IMAGES                         SELECTOR
+deployment.apps/sales-intelligence-api   3/3     3            3           19m   inference-api   sales-intelligence-api:1.0.0   app=sales-intelligence-api
+
+NAME                                         READY   STATUS    RESTARTS   AGE    IP          NODE             NOMINATED NODE   READINESS GATES
+pod/sales-intelligence-api-8fb77b844-7qkpj   1/1     Running   0          19m    10.1.0.29   docker-desktop   <none>           <none>
+pod/sales-intelligence-api-8fb77b844-jgbcn   1/1     Running   0          19m    10.1.0.27   docker-desktop   <none>           <none>
+pod/sales-intelligence-api-8fb77b844-rr824   1/1     Running   0          8m8s   10.1.0.30   docker-desktop   <none>           <none>
+
+NAME                                 TYPE       CLUSTER-IP       EXTERNAL-IP   PORT(S)          AGE   SELECTOR
+service/sales-intelligence-service   NodePort   10.109.132.144   <none>        8000:30080/TCP   19m   app=sales-intelligence-api

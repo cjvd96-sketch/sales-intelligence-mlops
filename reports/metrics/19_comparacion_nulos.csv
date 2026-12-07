@@ -1,0 +1,13 @@
+﻿Variable,Nulos iniciales,Nulos despues,% Nulos despues,Reduccion de nulos %
+lag_1,300,240,0.24,20.0
+lag_7,660,240,0.24,63.64
+lag_14,1080,240,0.24,77.78
+lag_28,1920,240,0.24,87.5
+rolling_mean_7,2100,0,0.0,100.0
+rolling_mean_14,4200,0,0.0,100.0
+rolling_mean_28,8400,0,0.0,100.0
+rolling_std_7,2100,0,0.0,100.0
+rolling_std_28,8400,0,0.0,100.0
+trend_7_28,8870,470,0.47,94.7
+growth_lag_7_14,2844,1812,1.82,36.29
+cv_28,8870,470,0.47,94.7

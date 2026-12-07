@@ -59,3 +59,10 @@ mlflow.db
 mlflow.db-*
 mlruns/
 mlartifacts/
+# Respaldos locales del proyecto
+backups/
+
+# Resultados temporales de pruebas
+.streamlit/cache/
+htmlcov/
+.coverage.*

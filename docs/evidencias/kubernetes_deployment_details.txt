@@ -1,0 +1,46 @@
+﻿Name:                   sales-intelligence-api
+Namespace:              sales-intelligence
+CreationTimestamp:      Sun, 06 Dec 2026 16:43:48 -0400
+Labels:                 app=sales-intelligence-api
+                        project=sales-intelligence-mlops
+Annotations:            deployment.kubernetes.io/revision: 1
+Selector:               app=sales-intelligence-api
+Replicas:               3 desired | 3 updated | 3 total | 3 available | 0 unavailable
+StrategyType:           RollingUpdate
+MinReadySeconds:        0
+RollingUpdateStrategy:  0 max unavailable, 1 max surge
+Pod Template:
+  Labels:  app=sales-intelligence-api
+  Containers:
+   inference-api:
+    Image:      sales-intelligence-api:1.0.0
+    Port:       8000/TCP (http)
+    Host Port:  0/TCP (http)
+    Limits:
+      cpu:     1
+      memory:  512Mi
+    Requests:
+      cpu:      250m
+      memory:   256Mi
+    Liveness:   http-get http://:8000/health delay=0s timeout=5s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:8000/health delay=0s timeout=5s period=5s #success=1 #failure=3
+    Startup:    http-get http://:8000/health delay=0s timeout=5s period=5s #success=1 #failure=60
+    Environment Variables from:
+      sales-intelligence-config  ConfigMap  Optional: false
+    Environment:
+      POD_NAME:     (v1:metadata.name)
+    Mounts:        <none>
+  Volumes:         <none>
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Conditions:
+  Type           Status  Reason
+  ----           ------  ------
+  Available      True    MinimumReplicasAvailable
+  Progressing    True    NewReplicaSetAvailable
+OldReplicaSets:  <none>
+NewReplicaSet:   sales-intelligence-api-8fb77b844 (3/3 replicas created)
+Events:
+  Type    Reason             Age    From                   Message
+  ----    ------             ----   ----                   -------
+  Normal  ScalingReplicaSet  5m27s  deployment-controller  Scaled up replica set sales-intelligence-api-8fb77b844 from 0 to 3

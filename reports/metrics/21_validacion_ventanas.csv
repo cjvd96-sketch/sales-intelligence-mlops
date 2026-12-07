@@ -1,0 +1,6 @@
+﻿Variable,Registros verificados,Errores,Estado
+rolling_mean_7,100,0,PASS
+rolling_std_7,100,0,PASS
+rolling_mean_14,100,0,PASS
+rolling_mean_28,100,0,PASS
+rolling_std_28,100,0,PASS

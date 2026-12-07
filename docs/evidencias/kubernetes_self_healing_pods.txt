@@ -1,0 +1,4 @@
+NAME                                     READY   STATUS    RESTARTS   AGE   IP          NODE             NOMINATED NODE   READINESS GATES
+sales-intelligence-api-8fb77b844-7qkpj   1/1     Running   0          12m   10.1.0.29   docker-desktop   <none>           <none>
+sales-intelligence-api-8fb77b844-jgbcn   1/1     Running   0          12m   10.1.0.27   docker-desktop   <none>           <none>
+sales-intelligence-api-8fb77b844-rr824   1/1     Running   0          41s   10.1.0.30   docker-desktop   <none>           <none>

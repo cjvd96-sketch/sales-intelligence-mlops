@@ -1,0 +1,7 @@
+﻿Tipo,Escenario,Run_ID
+Data Drift,Control,48b1d12a96034f92bd05d0dc426b19e5
+Data Drift,Moderado,ad797b6569a34468b79f2d410ce7835e
+Data Drift,Severo,3965873263884ef7a88ad3fd862f3b8a
+Concept Drift,Control,1373f35366534703ab6d21d4952db088
+Concept Drift,Moderado,4a27ae1a57a5422999aa549ce7f6ffa6
+Concept Drift,Severo,693fb9330c2f4668807121ac54ef0ca9
