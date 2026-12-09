@@ -1,0 +1,6 @@
+﻿{
+    "ProcessId":  6120,
+    "ParentProcessId":  11776,
+    "Name":  "python.exe",
+    "CommandLine":  "\"C:\\Users\\esteb\\anaconda3\\envs\\sales_mlops\\python.exe\" \"-m\" \"streamlit\" \"run\" \"app.py\" "
+}

@@ -1,0 +1,58 @@
+{
+  "global_critico": {
+    "entrada": [
+      "CRITICO",
+      0,
+      0,
+      0,
+      0
+    ],
+    "resultado": {
+      "Decision": "EVALUAR REENTRENAMIENTO",
+      "Reentrenar": false,
+      "Motivo": "Se detecto deterioro predictivo critico o persistente"
+    }
+  },
+  "persistencia": {
+    "entrada": [
+      "NORMAL",
+      3,
+      0,
+      0,
+      0
+    ],
+    "resultado": {
+      "Decision": "EVALUAR REENTRENAMIENTO",
+      "Reentrenar": false,
+      "Motivo": "Se detecto deterioro predictivo critico o persistente"
+    }
+  },
+  "prioridad_calidad": {
+    "entrada": [
+      "CRITICO",
+      3,
+      0,
+      1,
+      0
+    ],
+    "resultado": {
+      "Decision": "VALIDAR DATOS",
+      "Reentrenar": false,
+      "Motivo": "Existen problemas de calidad o indicadores no evaluables"
+    }
+  },
+  "control": {
+    "entrada": [
+      "NORMAL",
+      0,
+      0,
+      0,
+      0
+    ],
+    "resultado": {
+      "Decision": "MANTENER MODELO",
+      "Reentrenar": false,
+      "Motivo": "No se identificaron condiciones que justifiquen una intervencion"
+    }
+  }
+}

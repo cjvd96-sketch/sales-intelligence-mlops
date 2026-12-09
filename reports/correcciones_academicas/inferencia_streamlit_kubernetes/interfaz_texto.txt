@@ -1,0 +1,201 @@
+SALES
+INTELLIGENCE
+MLOps
+Inteligencia comercial predictiva
+NAVEGACION PRINCIPAL
+home
+
+Resumen ejecutivo
+
+bar_chart
+
+Análisis de ventas
+
+trending_up
+
+Predicción de ventas
+
+monitoring
+
+Data Drift
+
+show_chart
+
+Concept Drift
+
+notifications
+
+Alertas comerciales
+
+dns
+
+Infraestructura
+
+Sistema MLOps operativo
+
+Modelo: Champion V2
+
+API: Operativa
+
+MLflow: Operativo
+
+Réplicas disponibles: 3
+
+refresh
+
+Actualizar información
+
+Sales Intelligence MLOps
+
+Stop
+Deploy
+Predicción de ventas
+Servicio de inferencia predictiva
+
+Predicción de un día mediante el modelo desplegado en FastAPI y Kubernetes.
+
+Configurar predicción
+Selecciona una serie comercial histórica
+
+Conjunto de datos
+
+Monitoreo
+
+Fecha de predicción
+
+15/08/2017
+
+Sucursal
+
+3
+
+Familia
+
+Bebidas
+play_arrow
+
+Ejecutar predicción
+
+VENTA PREDICHA
+7.258,11
+Resultado de la API
+VENTA REAL
+6.915,00
+Registro histórico
+DESVIACIÓN PREDICTIVA
+4,96%
+Error absoluto: 343,11
+TIEMPO DE RESPUESTA
+781,8 ms
+Latencia HTTP observada
+Ventas reales vs. predicción
+Comparación del registro seleccionado
+6.915,00
+7.258,11
+0
+1000
+2000
+3000
+4000
+5000
+6000
+7000
+Venta predicha
+Venta real
+Volumen de ventas
+Trazabilidad de inferencia
+Información devuelta por FastAPI
+Inferencia ejecutada correctamente
+
+Versión del modelo: 2
+
+Horizonte predictivo: 1 día
+
+Variables predictoras: 42
+
+Pod de Kubernetes:
+
+sales-intelligence-api-8fb77b844-rr824
+keyboard_arrow_right
+
+Consultar identificador MLflow
+
+0,119%
+0,166%
+0,168%
+0,182%
+0,199%
+0,386%
+0,493%
+0,585%
+0,625%
+1,097%
+1,882%
+2,103%
+4,498%
+5,606%
+17,439%
+63,342%
+0
+20
+40
+60
+onpromotion
+cv_28
+is_weekend
+week_of_year
+time_index
+day_of_year
+trend_7_28
+day_of_week
+day_of_month
+rolling_std_7
+lag_28
+rolling_mean_14
+lag_14
+lag_1
+rolling_mean_7
+lag_7
+Importancia (%)
+
+El modelo presenta una fuerte dependencia de las variables historicas de ventas. La importancia interna de los predictores no representa un efecto causal.
+
+keyboard_arrow_right
+
+Consultar ranking completo
+
+Contexto histórico de ventas
+Hasta 30 días previos a la fecha seleccionada
+16/07
+23/07
+30/07
+06/08
+13/08
+0
+5k
+10k
+Venta real
+Predicción API
+Volumen de ventas
+
+La serie se limita al conjunto de datos seleccionado.
+
+Simulación de escenarios promocionales
+Análisis de sensibilidad del modelo
+
+Se modifica únicamente la variable onpromotion. Los demás predictores permanecen constantes.
+
+Productos en promoción
+
+13
+
+Predicción base
+
+7.258,11
+
+Máximo observado
+
+248
+analytics
+
+Simular escenario promocional

@@ -1,0 +1,123 @@
+{
+  "seed": 42,
+  "input_sha256": {
+    "data\\processed\\train.parquet": "9b94440719b72bce162bbc4a8a1e307cffbc55d4d5479bc76b8daed408ad919d",
+    "data\\baseline\\baseline_train.parquet": "5fc8e25f467e0e969c7a55ced52aa09336a5a0859440d15a86af647243574eb0",
+    "reports\\monitoring\\20261207T003010360971Z\\predicciones.parquet": "ac45b52b171788ff75fb0bae64cf5a82c52720b861cea4dbc848464859dbbadd",
+    "monitoring\\monitoring_policy.json": "1fd720647ef5882c4dba20b81bf6bf5b19ca0b7a497416cf423f6b3e74708721"
+  },
+  "final_sha256": {
+    "data\\processed\\train.parquet": "9b94440719b72bce162bbc4a8a1e307cffbc55d4d5479bc76b8daed408ad919d",
+    "data\\baseline\\baseline_train.parquet": "5fc8e25f467e0e969c7a55ced52aa09336a5a0859440d15a86af647243574eb0",
+    "reports\\monitoring\\20261207T003010360971Z\\predicciones.parquet": "ac45b52b171788ff75fb0bae64cf5a82c52720b861cea4dbc848464859dbbadd",
+    "monitoring\\monitoring_policy.json": "1fd720647ef5882c4dba20b81bf6bf5b19ca0b7a497416cf423f6b3e74708721"
+  },
+  "train_records": 85740,
+  "sample_a": 42870,
+  "sample_b": 42870,
+  "strata": 19920,
+  "strata_missing_one_sample": 180,
+  "max_stratum_difference": 1,
+  "train_min": "2013-01-29 00:00:00",
+  "train_max": "2016-12-31 00:00:00",
+  "features": 42,
+  "nulls_train": 3352,
+  "changed_promotions": 22207,
+  "control_states": {
+    "NORMAL": 42
+  },
+  "injected_states": {
+    "NORMAL": 41,
+    "CRITICO": 1
+  },
+  "promotion_control": {
+    "PSI": 0.0029412525537644775,
+    "Estado_PSI": "NORMAL"
+  },
+  "promotion_injected": {
+    "PSI": 1.048755856259323,
+    "Estado_PSI": "CRITICO"
+  },
+  "phase_dates": {
+    "Control": {
+      "start": "2017-07-01 00:00:00",
+      "end": "2017-07-14 00:00:00",
+      "days": 14
+    },
+    "Moderado": {
+      "start": "2017-07-15 00:00:00",
+      "end": "2017-07-29 00:00:00",
+      "days": 15
+    },
+    "Severo": {
+      "start": "2017-07-30 00:00:00",
+      "end": "2017-08-15 00:00:00",
+      "days": 17
+    }
+  },
+  "phase_wape": {
+    "Control": 6.811599696961896,
+    "Moderado": 17.822143186893705,
+    "Severo": 50.9355500732213
+  },
+  "max_critical_streak": 30,
+  "first_persistence": "2017-07-19 00:00:00",
+  "decisiones": {
+    "global_critico": {
+      "entrada": [
+        "CRITICO",
+        0,
+        0,
+        0,
+        0
+      ],
+      "resultado": {
+        "Decision": "EVALUAR REENTRENAMIENTO",
+        "Reentrenar": false,
+        "Motivo": "Se detecto deterioro predictivo critico o persistente"
+      }
+    },
+    "persistencia": {
+      "entrada": [
+        "NORMAL",
+        3,
+        0,
+        0,
+        0
+      ],
+      "resultado": {
+        "Decision": "EVALUAR REENTRENAMIENTO",
+        "Reentrenar": false,
+        "Motivo": "Se detecto deterioro predictivo critico o persistente"
+      }
+    },
+    "prioridad_calidad": {
+      "entrada": [
+        "CRITICO",
+        3,
+        0,
+        1,
+        0
+      ],
+      "resultado": {
+        "Decision": "VALIDAR DATOS",
+        "Reentrenar": false,
+        "Motivo": "Existen problemas de calidad o indicadores no evaluables"
+      }
+    },
+    "control": {
+      "entrada": [
+        "NORMAL",
+        0,
+        0,
+        0,
+        0
+      ],
+      "resultado": {
+        "Decision": "MANTENER MODELO",
+        "Reentrenar": false,
+        "Motivo": "No se identificaron condiciones que justifiquen una intervencion"
+      }
+    }
+  }
+}

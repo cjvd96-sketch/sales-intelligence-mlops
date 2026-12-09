@@ -1,0 +1,50 @@
+﻿[
+    {
+        "Path":  "C:\\Users\\esteb\\OneDrive\\Desktop\\sales-intelligence-mlops\\data\\processed\\train.parquet",
+        "Inicial":  "9B94440719B72BCE162BBC4A8A1E307CFFBC55D4D5479BC76B8DAED408AD919D",
+        "Final":  "9B94440719B72BCE162BBC4A8A1E307CFFBC55D4D5479BC76B8DAED408AD919D",
+        "Igual":  true
+    },
+    {
+        "Path":  "C:\\Users\\esteb\\OneDrive\\Desktop\\sales-intelligence-mlops\\data\\baseline\\baseline_train.parquet",
+        "Inicial":  "5FC8E25F467E0E969C7A55CED52AA09336A5A0859440D15A86AF647243574EB0",
+        "Final":  "5FC8E25F467E0E969C7A55CED52AA09336A5A0859440D15A86AF647243574EB0",
+        "Igual":  true
+    },
+    {
+        "Path":  "C:\\Users\\esteb\\OneDrive\\Desktop\\sales-intelligence-mlops\\reports\\monitoring\\20261207T003010360971Z\\predicciones.parquet",
+        "Inicial":  "AC45B52B171788FF75FB0BAE64CF5A82C52720B861CEA4DBC848464859DBBADD",
+        "Final":  "AC45B52B171788FF75FB0BAE64CF5A82C52720B861CEA4DBC848464859DBBADD",
+        "Igual":  true
+    },
+    {
+        "Path":  "C:\\Users\\esteb\\OneDrive\\Desktop\\sales-intelligence-mlops\\monitoring\\monitoring_policy.json",
+        "Inicial":  "1FD720647EF5882C4DBA20B81BF6BF5B19CA0B7A497416CF423F6B3E74708721",
+        "Final":  "1FD720647EF5882C4DBA20B81BF6BF5B19CA0B7A497416CF423F6B3E74708721",
+        "Igual":  true
+    },
+    {
+        "Path":  "C:\\Users\\esteb\\OneDrive\\Desktop\\sales-intelligence-mlops\\monitoring\\monitoring_functions.py",
+        "Inicial":  "B2D3594B3676FEAD642535893FC7EB5E63967378FD56026F1D244F8652F1F226",
+        "Final":  "B2D3594B3676FEAD642535893FC7EB5E63967378FD56026F1D244F8652F1F226",
+        "Igual":  true
+    },
+    {
+        "Path":  "C:\\Users\\esteb\\OneDrive\\Desktop\\sales-intelligence-mlops\\monitoring\\run_monitoring.py",
+        "Inicial":  "CE1FCE6053D9FD1DBEDBDE25B0C632AFAC629D8B1257206B41711E8AAD055776",
+        "Final":  "CE1FCE6053D9FD1DBEDBDE25B0C632AFAC629D8B1257206B41711E8AAD055776",
+        "Igual":  true
+    },
+    {
+        "Path":  "C:\\Users\\esteb\\OneDrive\\Desktop\\sales-intelligence-mlops\\model_manifest.json",
+        "Inicial":  "68148E57834EE0D591F6A8EC033F0D7CF4820F0908B9B059BC0E233D30D50FCA",
+        "Final":  "68148E57834EE0D591F6A8EC033F0D7CF4820F0908B9B059BC0E233D30D50FCA",
+        "Igual":  true
+    },
+    {
+        "Path":  "C:\\Users\\esteb\\OneDrive\\Desktop\\sales-intelligence-mlops\\reports\\informe_final\\documentos\\Informe_Cientifico_Final_v1.2.1.docx",
+        "Inicial":  "C805C700AFED7EA1D61884BB8D4C8F76B50BBAC237EDAA9CC58A1563DFF09D76",
+        "Final":  "C805C700AFED7EA1D61884BB8D4C8F76B50BBAC237EDAA9CC58A1563DFF09D76",
+        "Igual":  true
+    }
+]

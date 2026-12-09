@@ -76,3 +76,8 @@ reports/informe_final/scripts/playwright_env/
 
 # Estado local de la automatizacion
 /runtime/
+
+# Respaldos locales y archivos temporales de Word
+backups/
+~$*.docx
+~$*.doc
